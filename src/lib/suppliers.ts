@@ -206,6 +206,29 @@ export function matchesSupplierSearch(
   });
 }
 
+const CONTACT_FIELDS = ["phone", "email", "website", "whatsapp"] as const;
+
+export function hasSupplierContactInfo(supplier: Supplier): boolean {
+  return CONTACT_FIELDS.some((field) => {
+    const value = supplier[field as keyof Supplier];
+    return typeof value === "string" && value.trim().length > 0;
+  });
+}
+
+export function isPlaceholderSupplierTitle(supplier: Supplier): boolean {
+  const title = typeof supplier.name === "string" ? supplier.name.trim() : "";
+  return /(station|logistics|fbo|advisory|customs)\s*note\s*$/i.test(title);
+}
+
+export function isValidSupplier(supplier: Supplier): boolean {
+  const name = typeof supplier.name === "string" ? supplier.name.trim() : "";
+  return (
+    name.length > 0 &&
+    hasSupplierContactInfo(supplier) &&
+    !isPlaceholderSupplierTitle(supplier)
+  );
+}
+
 export async function fetchSuppliers(): Promise<Supplier[]> {
   if (!supabase) {
     throw new Error(
@@ -245,19 +268,21 @@ export async function fetchSuppliers(): Promise<Supplier[]> {
   }
 
   return sortSuppliers(
-    ((supplierResult.data ?? []) as Supplier[]).map((supplier) => ({
-      ...supplier,
-      note_content:
-        typeof supplier.note_content === "string"
-          ? sanitizeDirectoryText(supplier.note_content)
-          : supplier.note_content,
-      reviews: sortReviews(
-        reviewsBySupplier.get(String(supplier.id)) ?? [],
-      ).map((review) => ({
-        ...review,
-        comment: sanitizeDirectoryText(review.comment),
-      })),
-    })),
+    ((supplierResult.data ?? []) as Supplier[])
+      .map((supplier) => ({
+        ...supplier,
+        note_content:
+          typeof supplier.note_content === "string"
+            ? sanitizeDirectoryText(supplier.note_content)
+            : supplier.note_content,
+        reviews: sortReviews(
+          reviewsBySupplier.get(String(supplier.id)) ?? [],
+        ).map((review) => ({
+          ...review,
+          comment: sanitizeDirectoryText(review.comment),
+        })),
+      }))
+      .filter(isValidSupplier),
   );
 }
 
@@ -281,32 +306,6 @@ export function getWebsiteHref(website: string): string {
 export function getPhoneHref(phone: string): string {
   const normalized = phone.trim().replace(/[^\d+]/g, "");
   return `tel:${normalized || phone.trim()}`;
-}
-
-export function getEmailOrderHref(supplier: Supplier): string {
-  if (!supplier.email) {
-    return "";
-  }
-
-  const subject = `Catering order — ${supplier.name}`;
-  const location = supplier.city ? ` for ${supplier.city}` : "";
-  const body = [
-    `Hello ${supplier.name},`,
-    "",
-    `I'd like to request catering${location}.`,
-    "",
-    "Flight date:",
-    "Departure time:",
-    "Aircraft / tail number:",
-    "Passengers:",
-    "Crew dietary notes:",
-    "",
-    "Thank you!",
-  ].join("\n");
-
-  return `mailto:${supplier.email.trim()}?subject=${encodeURIComponent(
-    subject,
-  )}&body=${encodeURIComponent(body)}`;
 }
 
 export function formatSupplierContact(supplier: Supplier): string {

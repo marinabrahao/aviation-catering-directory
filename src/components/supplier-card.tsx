@@ -1,16 +1,18 @@
 "use client";
 
 import {
+  Copy,
   NotebookText,
   Plus,
   Star,
   TriangleAlert,
   UserRound,
 } from "lucide-react";
+import { useState } from "react";
 import { getReviewAuthorName, isWarningComment } from "@/lib/reviews";
 import {
-  getEmailOrderHref,
   getPhoneHref,
+  getSupplierNoteText,
   getSupplierReviews,
   getSupplierSubtitle,
   getWebsiteHref,
@@ -24,6 +26,7 @@ type SupplierCardProps = {
   isFavorite: boolean;
   onToggleFavorite: (id: string) => void;
   onCopy: (supplier: Supplier) => void;
+  onCopyEmail: (email: string) => void;
   onOpenReviews: (supplier: Supplier, mode: "list" | "add") => void;
   onOpenClaim: (supplier: Supplier) => void;
 };
@@ -39,6 +42,7 @@ export function SupplierCard({
   isFavorite,
   onToggleFavorite,
   onCopy,
+  onCopyEmail,
   onOpenReviews,
   onOpenClaim,
 }: SupplierCardProps) {
@@ -54,6 +58,11 @@ export function SupplierCard({
   const noteLabel = `${reviewCount} community ${
     reviewCount === 1 ? "note" : "notes"
   }`;
+  const noteText = getSupplierNoteText(supplier);
+  const hasNoteText = noteText.trim().length > 0;
+  const [emailOpen, setEmailOpen] = useState(false);
+  const emailRowId = `email-row-${String(supplier.id)}`;
+  const supplierEmail = supplier.email;
 
   return (
     <article className="flex min-h-[228px] flex-col rounded-2xl border border-line bg-card p-5 shadow-[0_1px_2px_rgba(30,30,30,0.025)] transition-shadow duration-200 hover:shadow-[0_18px_40px_-28px_rgba(30,30,30,0.3)] sm:p-6">
@@ -122,89 +131,84 @@ export function SupplierCard({
         </p>
       ) : null}
 
-      <div
-        className={`mt-4 rounded-xl border px-3.5 py-2.5 text-sm ${
-          latestWarning
-            ? "border-[#E8C9B6] bg-[#FBF1E8]"
-            : "border-[#EAE5DC] bg-[#FAF8F5]"
-        }`}
-      >
-        {latestReview ? (
-          <>
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-              <span
-                className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em] ${
-                  latestWarning
-                    ? "bg-[#F1D6C6] text-[#8A4B25]"
-                    : "bg-[#EFECE6] text-bronze"
+      {latestReview || hasNoteText ? (
+        <div
+          className={`mt-4 rounded-xl border px-3.5 py-2.5 text-sm ${
+            latestWarning
+              ? "border-[#E8C9B6] bg-[#FBF1E8]"
+              : "border-[#EAE5DC] bg-[#FAF8F5]"
+          }`}
+        >
+          {latestReview ? (
+            <>
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span
+                  className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em] ${
+                    latestWarning
+                      ? "bg-[#F1D6C6] text-[#8A4B25]"
+                      : "bg-[#EFECE6] text-bronze"
+                  }`}
+                >
+                  <UserRound className="h-3 w-3" strokeWidth={1.8} />
+                  {getReviewAuthorName(latestReview)}
+                </span>
+                {latestWarning ? (
+                  <span className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#A15C2B]">
+                    <TriangleAlert className="h-3 w-3" strokeWidth={1.9} />
+                    Warning
+                  </span>
+                ) : null}
+              </div>
+
+              <p
+                className={`mt-1.5 line-clamp-4 whitespace-pre-line text-sm leading-relaxed ${
+                  latestWarning ? "text-[#8A4B25]" : "text-muted"
                 }`}
               >
-                <UserRound className="h-3 w-3" strokeWidth={1.8} />
-                {getReviewAuthorName(latestReview)}
-              </span>
-              {latestWarning ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#A15C2B]">
-                  <TriangleAlert className="h-3 w-3" strokeWidth={1.9} />
-                  Warning
-                </span>
-              ) : null}
-            </div>
+                {latestReview.comment}
+              </p>
 
-            <p
-              className={`mt-1.5 line-clamp-4 whitespace-pre-line text-sm leading-relaxed ${
-                latestWarning ? "text-[#8A4B25]" : "text-muted"
-              }`}
-            >
-              {latestReview.comment}
-            </p>
-
-            <div
-              className={`mt-2 flex flex-wrap items-center justify-between gap-2 border-t pt-2 ${
-                latestWarning ? "border-[#E8C9B6]" : "border-[#EAE5DC]/80"
-              }`}
-            >
-              <button
-                type="button"
-                onClick={() => onOpenReviews(supplier, "add")}
-                className="inline-flex items-center gap-1 text-[11px] font-semibold text-bronze transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
+              <div
+                className={`mt-2 flex flex-wrap items-center justify-between gap-2 border-t pt-2 ${
+                  latestWarning ? "border-[#E8C9B6]" : "border-[#EAE5DC]/80"
+                }`}
               >
-                <Plus className="h-3 w-3" strokeWidth={2.2} />
-                Add comment
-              </button>
-              <button
-                type="button"
-                onClick={() => onOpenReviews(supplier, "list")}
-                className="text-[11px] font-medium text-muted transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
-              >
-                View all ({reviewCount})
-              </button>
-            </div>
-          </>
-        ) : (
-          <>
-            <p className="text-sm leading-relaxed text-muted">
-              No crew notes yet. Add the first anonymous or named comment.
-            </p>
-            <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-[#EAE5DC]/80 pt-2">
-              <button
-                type="button"
-                onClick={() => onOpenReviews(supplier, "add")}
-                className="inline-flex items-center gap-1 text-[11px] font-semibold text-bronze transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
-              >
-                <Plus className="h-3 w-3" strokeWidth={2.2} />
-                Add comment
-              </button>
-              <button
-                type="button"
-                onClick={() => onOpenReviews(supplier, "list")}
-                className="text-[11px] font-medium text-muted transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
-              >
-                View all (0)
-              </button>
-            </div>
-          </>
-        )}
-      </div>
+                <button
+                  type="button"
+                  onClick={() => onOpenReviews(supplier, "add")}
+                  className="inline-flex items-center gap-1 text-[11px] font-semibold text-bronze transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
+                >
+                  <Plus className="h-3 w-3" strokeWidth={2.2} />
+                  Add comment
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onOpenReviews(supplier, "list")}
+                  className="text-[11px] font-medium text-muted transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
+                >
+                  View all ({reviewCount})
+                </button>
+              </div>
+            </>
+          ) : (
+            <>
+              <p className="whitespace-pre-line text-sm leading-relaxed text-muted">
+                {noteText}
+              </p>
+              <div className="mt-2 flex flex-wrap items-center gap-2 border-t border-[#EAE5DC]/80 pt-2">
+                <button
+                  type="button"
+                  onClick={() => onOpenReviews(supplier, "add")}
+                  className="inline-flex items-center gap-1 text-[11px] font-semibold text-bronze transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
+                >
+                  <Plus className="h-3 w-3" strokeWidth={2.2} />
+                  Add comment
+                </button>
+              </div>
+            </>
+          )}
+        </div>
+      ) : null}
 
       <div className="mt-auto flex flex-wrap items-end justify-between gap-x-4 gap-y-3 pt-5">
         <div className="flex flex-wrap items-center gap-2.5">
@@ -215,12 +219,15 @@ export function SupplierCard({
           ) : null}
 
           {supplier.email ? (
-            <a
-              href={getEmailOrderHref(supplier)}
+            <button
+              type="button"
+              onClick={() => setEmailOpen((open) => !open)}
+              aria-expanded={emailOpen}
+              aria-controls={emailRowId}
               className={solidButtonClass}
             >
               Email order
-            </a>
+            </button>
           ) : null}
 
           {supplier.website ? (
@@ -245,6 +252,26 @@ export function SupplierCard({
           </button>
         </div>
       </div>
+
+      {emailOpen && supplierEmail ? (
+        <div
+          id={emailRowId}
+          className="mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 rounded-xl border border-line bg-cream px-3.5 py-2.5 pl-4"
+        >
+          <span className="min-w-0 flex-1 break-all font-mono text-[13px] leading-relaxed text-ink">
+            {supplierEmail}
+          </span>
+          <button
+            type="button"
+            onClick={() => onCopyEmail(supplierEmail)}
+            aria-label={`Copy ${supplierEmail}`}
+            className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-line bg-white px-3.5 text-[13px] font-medium text-ink transition hover:border-bronze/30 hover:bg-sand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
+          >
+            <Copy className="h-3.5 w-3.5" strokeWidth={1.8} />
+            Copy
+          </button>
+        </div>
+      ) : null}
 
       <div className="mt-3 flex justify-end">
         <button

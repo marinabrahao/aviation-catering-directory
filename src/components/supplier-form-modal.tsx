@@ -96,6 +96,15 @@ export function SupplierFormModal({ onClose, onSaved }: SupplierFormModalProps) 
       return;
     }
 
+    const hasContactMethod = [values.phone, values.email, values.website].some(
+      (value) => value.trim().length > 0,
+    );
+
+    if (!hasContactMethod) {
+      setError("Add at least one contact method (phone, email, or website).");
+      return;
+    }
+
     if (!supabase) {
       setError(
         "Supabase is not configured. Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY to .env.local.",

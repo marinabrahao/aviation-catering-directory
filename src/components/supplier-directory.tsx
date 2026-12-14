@@ -21,6 +21,7 @@ import {
   fetchSuppliers,
   formatSupplierContact,
   getSupplierReviews,
+  isValidSupplier,
   matchesSupplierSearch,
   normalizeRegion,
   REGION_OPTIONS,
@@ -133,6 +134,18 @@ export function SupplierDirectory() {
     [showToast],
   );
 
+  const handleCopyEmail = useCallback(
+    async (email: string) => {
+      try {
+        await copyToClipboard(email);
+        showToast("Email copied");
+      } catch {
+        showToast("Couldn’t copy");
+      }
+    },
+    [showToast],
+  );
+
   const openAddForm = useCallback(() => {
     setFormOpen(true);
   }, []);
@@ -174,12 +187,14 @@ export function SupplierDirectory() {
             (supplier) => String(supplier.id) !== String(saved.id),
           );
 
+          const candidate = {
+            ...saved,
+            reviews: saved.reviews ?? existing?.reviews ?? [],
+          };
+
           return sortSuppliers([
             ...remaining,
-            {
-              ...saved,
-              reviews: saved.reviews ?? existing?.reviews ?? [],
-            },
+            ...(isValidSupplier(candidate) ? [candidate] : []),
           ]);
         });
         setError(null);
@@ -374,6 +389,7 @@ export function SupplierDirectory() {
                   isFavorite={favorites.has(String(supplier.id))}
                   onToggleFavorite={toggleFavorite}
                   onCopy={handleCopy}
+                  onCopyEmail={handleCopyEmail}
                   onOpenReviews={openReviews}
                   onOpenClaim={openClaim}
                 />
@@ -413,7 +429,8 @@ export function SupplierDirectory() {
           {toast}
         </div>
       ) : null}
-    </div>
+
+      </div>
   );
 }
 

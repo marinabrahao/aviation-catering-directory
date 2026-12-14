@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Listing requests</title>
+  </head>
+  <body>
+    <!--
+      Netlify Forms target for the "Claim &amp; Verify Business" /
+      "Request Removal / Opt-Out" modal. The modal submits this form via fetch
+      with "Content-Type: application/x-www-form-urlencoded"; Netlify detects
+      the form here and emails every submission to the configured
+      notification address.
+    -->
+    <form
+      name="listing-requests"
+      method="POST"
+      action="/__forms.html"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+    >
+      <input type="hidden" name="form-name" value="listing-requests" />
+      <input type="hidden" name="bot-field" />
+      <input type="hidden" name="requestType" />
+      <input type="hidden" name="supplierName" />
+      <input type="hidden" name="supplierIcao" />
+      <input type="hidden" name="businessEmail" />
+      <input type="hidden" name="message" />
+    </form>
+  </body>
+</html>

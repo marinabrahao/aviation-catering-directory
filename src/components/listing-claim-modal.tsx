@@ -3,6 +3,10 @@
 import { Check, LoaderCircle, ShieldCheck, X } from "lucide-react";
 import { useEffect, useState, type FormEvent } from "react";
 import { getSupplierSubtitle } from "@/lib/suppliers";
+import {
+  buildListingRequestsPayload,
+  submitListingRequestToNetlify,
+} from "@/lib/listing-requests";
 import { supabase } from "@/lib/supabase";
 import type { Supplier } from "@/lib/types";
 
@@ -51,28 +55,43 @@ export function ListingClaimModal({
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    if (!supabase) {
-      setError("The request service is not configured.");
-      return;
-    }
-
     setSaving(true);
     setError(null);
 
     try {
-      const { error: insertError } = await supabase
-        .from("supplier_updates")
-        .insert({
-          supplier_id: supplier.id,
-          supplier_name: supplier.name,
-          request_type: requestType,
-          business_email: email.trim(),
-          message: message.trim(),
-          status: "pending",
-        });
+      if (supabase) {
+        const { error: insertError } = await supabase
+          .from("supplier_updates")
+          .insert({
+            supplier_id: supplier.id,
+            supplier_name: supplier.name,
+            request_type: requestType,
+            business_email: email.trim(),
+            message: message.trim(),
+            status: "pending",
+          });
 
-      if (insertError) {
-        throw new Error(insertError.message);
+        if (insertError) {
+          console.warn(
+            "[listing-request] Could not save to Supabase:",
+            insertError.message,
+          );
+        }
+      }
+
+      const payload = buildListingRequestsPayload(
+        supplier,
+        requestType,
+        email,
+        message,
+      );
+
+      const delivered = await submitListingRequestToNetlify(payload);
+
+      if (!delivered) {
+        throw new Error(
+          "The request could not be delivered. Please try again, or email bemacabinsystems@gmail.com directly.",
+        );
       }
 
       setSuccess(true);
