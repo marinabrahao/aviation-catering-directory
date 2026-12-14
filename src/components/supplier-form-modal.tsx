@@ -6,16 +6,14 @@ import { sanitizeDirectoryText } from "@/lib/sanitize";
 import {
   normalizeIataCodes,
   normalizeIcaoCodes,
-  normalizeRegion,
   REGION_OPTIONS,
 } from "@/lib/suppliers";
 import { supabase } from "@/lib/supabase";
 import type { Supplier } from "@/lib/types";
 
 type SupplierFormModalProps = {
-  supplier: Supplier | null;
   onClose: () => void;
-  onSaved: (supplier: Supplier | null, mode: "created" | "updated") => void;
+  onSaved: (supplier: Supplier | null) => void;
 };
 
 type FormValues = {
@@ -50,38 +48,13 @@ const inputClass =
 const textareaClass =
   "min-h-[104px] w-full resize-y rounded-xl border border-line bg-white px-3.5 py-3 text-[15px] leading-relaxed text-ink outline-none transition placeholder:text-muted/50 focus:border-bronze/40 focus:ring-4 focus:ring-bronze/10";
 
-function valuesFromSupplier(supplier: Supplier | null): FormValues {
-  if (!supplier) {
-    return { ...EMPTY_VALUES };
-  }
-
-  return {
-    name: supplier.name ?? "",
-    icao: normalizeIcaoCodes(supplier.icao_codes).join(", "),
-    iata: normalizeIataCodes(supplier.iata_codes).join(", "),
-    city: supplier.city ?? "",
-    country: supplier.country ?? "",
-    region: normalizeRegion(supplier.region),
-    phone: supplier.phone ?? "",
-    email: supplier.email ?? "",
-    website: supplier.website ?? "",
-    noteContent: supplier.note_content ?? "",
-  };
-}
-
 function toNullable(value: string): string | null {
   const trimmed = value.trim();
   return trimmed.length > 0 ? trimmed : null;
 }
 
-export function SupplierFormModal({
-  supplier,
-  onClose,
-  onSaved,
-}: SupplierFormModalProps) {
-  const [values, setValues] = useState<FormValues>(() =>
-    valuesFromSupplier(supplier),
-  );
+export function SupplierFormModal({ onClose, onSaved }: SupplierFormModalProps) {
+  const [values, setValues] = useState<FormValues>({ ...EMPTY_VALUES });
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -103,18 +76,8 @@ export function SupplierFormModal({
     };
   }, [onClose]);
 
-  const isEditing = Boolean(supplier);
-  const isStationNote = supplier?.entry_type === "station_note";
-  const formTitle = isEditing
-    ? isStationNote
-      ? "Edit station note"
-      : "Edit supplier"
-    : "Add a supplier";
-  const formDescription = isEditing
-    ? isStationNote
-      ? "Update the airport advisory and crew note."
-      : "Keep the crew’s contact details up to date."
-    : "Share a trusted catering contact with the crew.";
+  const formTitle = "Add a supplier";
+  const formDescription = "Share a trusted catering contact with the crew.";
 
   function updateField<K extends keyof FormValues>(
     key: K,
@@ -154,30 +117,22 @@ export function SupplierFormModal({
       email: toNullable(values.email),
       website: toNullable(values.website),
       note_content: sanitizeDirectoryText(values.noteContent.trim()),
-      entry_type: supplier?.entry_type ?? "supplier",
+      entry_type: "supplier",
     };
 
     try {
-      const request = supplier
-        ? supabase
-            .from("suppliers")
-            .update(payload)
-            .eq("id", supplier.id)
-            .select()
-            .single()
-        : supabase.from("suppliers").insert(payload).select().single();
-
-      const { data, error: saveError } = await request;
+      const { data, error: saveError } = await supabase
+        .from("suppliers")
+        .insert(payload)
+        .select()
+        .single();
 
       if (saveError) {
         setError(saveError.message);
         return;
       }
 
-      onSaved(
-        (data as Supplier | null) ?? null,
-        supplier ? "updated" : "created",
-      );
+      onSaved((data as Supplier | null) ?? null);
       onClose();
     } catch (caught) {
       setError(
@@ -383,7 +338,7 @@ export function SupplierFormModal({
                   error,
                 ) ? (
                   <p className="mt-2 text-[12px] leading-relaxed text-bronze/80">
-                    The Supabase anon role may need INSERT / UPDATE privileges
+                    The Supabase anon role may need INSERT privileges
                     on <code className="font-mono">public.suppliers</code>.
                   </p>
                 ) : null}
@@ -407,7 +362,7 @@ export function SupplierFormModal({
               {saving ? (
                 <LoaderCircle className="h-4 w-4 animate-spin" strokeWidth={2} />
               ) : null}
-              {isEditing ? "Save changes" : "Add supplier"}
+              Add supplier
             </button>
           </div>
         </form>

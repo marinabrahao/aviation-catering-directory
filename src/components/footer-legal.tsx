@@ -53,12 +53,9 @@ export function FooterLegal() {
           >
             <div className="flex items-start justify-between gap-4 border-b border-[#EAE5DC] bg-[#FAF8F5] px-5 py-5 sm:px-7">
               <div>
-                <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-bronze">
-                  Auta Cabin Systems
-                </p>
                 <h2
                   id="privacy-modal-title"
-                  className="mt-1 text-[21px] font-semibold tracking-[-0.02em] text-ink"
+                  className="text-[21px] font-semibold tracking-[-0.02em] text-ink"
                 >
                   Privacy &amp; Directory Terms
                 </h2>

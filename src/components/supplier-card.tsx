@@ -2,7 +2,6 @@
 
 import {
   NotebookText,
-  Pencil,
   Plus,
   Star,
   TriangleAlert,
@@ -25,7 +24,6 @@ type SupplierCardProps = {
   isFavorite: boolean;
   onToggleFavorite: (id: string) => void;
   onCopy: (supplier: Supplier) => void;
-  onEdit: (supplier: Supplier) => void;
   onOpenReviews: (supplier: Supplier, mode: "list" | "add") => void;
   onOpenClaim: (supplier: Supplier) => void;
 };
@@ -41,7 +39,6 @@ export function SupplierCard({
   isFavorite,
   onToggleFavorite,
   onCopy,
-  onEdit,
   onOpenReviews,
   onOpenClaim,
 }: SupplierCardProps) {
@@ -245,14 +242,6 @@ export function SupplierCard({
             className="rounded-full px-2 py-1.5 text-[15px] font-medium text-muted transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
           >
             Copy
-          </button>
-          <button
-            type="button"
-            onClick={() => onEdit(supplier)}
-            aria-label={`Edit ${supplier.name}`}
-            className="flex h-9 w-9 items-center justify-center rounded-full text-muted transition hover:bg-sand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
-          >
-            <Pencil className="h-[17px] w-[17px]" strokeWidth={1.7} />
           </button>
         </div>
       </div>

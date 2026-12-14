@@ -1,6 +1,7 @@
 "use client";
 
 import { Check, Plus, Search, X } from "lucide-react";
+import Image from "next/image";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BemFooter } from "@/components/bem-footer";
 import { BemHeader } from "@/components/bem-header";
@@ -44,7 +45,6 @@ export function SupplierDirectory() {
   const { favorites, toggleFavorite } = useFavorites();
   const [toast, setToast] = useState<string | null>(null);
   const [formOpen, setFormOpen] = useState(false);
-  const [editingSupplier, setEditingSupplier] = useState<Supplier | null>(null);
   const [reviewsDrawer, setReviewsDrawer] =
     useState<ReviewsDrawerState | null>(null);
   const [claimSupplier, setClaimSupplier] = useState<Supplier | null>(null);
@@ -134,18 +134,11 @@ export function SupplierDirectory() {
   );
 
   const openAddForm = useCallback(() => {
-    setEditingSupplier(null);
-    setFormOpen(true);
-  }, []);
-
-  const openEditForm = useCallback((supplier: Supplier) => {
-    setEditingSupplier(supplier);
     setFormOpen(true);
   }, []);
 
   const closeForm = useCallback(() => {
     setFormOpen(false);
-    setEditingSupplier(null);
   }, []);
 
   const openReviews = useCallback(
@@ -169,7 +162,7 @@ export function SupplierDirectory() {
   }, []);
 
   const handleSaved = useCallback(
-    (saved: Supplier | null, mode: "created" | "updated") => {
+    (saved: Supplier | null) => {
       if (!saved) {
         void loadSuppliers();
       } else {
@@ -193,7 +186,7 @@ export function SupplierDirectory() {
         setStatus("ready");
       }
 
-      showToast(mode === "created" ? "Supplier added" : "Changes saved");
+      showToast("Supplier added");
     },
     [loadSuppliers, showToast],
   );
@@ -243,6 +236,8 @@ export function SupplierDirectory() {
   }, [regionFilter, search, suppliers]);
 
   const isSearching = search.trim().length > 0;
+
+  const isDefaultView = search.trim() === "" && regionFilter === "all";
 
   const clearFilters = useCallback(() => {
     setSearch("");
@@ -338,11 +333,25 @@ export function SupplierDirectory() {
             />
           ) : null}
 
-          {status === "ready" && suppliers.length === 0 ? (
+          {status === "ready" && isDefaultView ? (
+            <div className="min-h-[380px] flex flex-col items-center justify-center pointer-events-none select-none">
+              <Image
+                src="/bem-logo.png"
+                alt=""
+                aria-hidden="true"
+                width={800}
+                height={457}
+                className="h-auto w-56 opacity-20 md:w-72"
+              />
+            </div>
+          ) : null}
+
+          {status === "ready" && !isDefaultView && suppliers.length === 0 ? (
             <EmptyState onAdd={openAddForm} />
           ) : null}
 
           {status === "ready" &&
+          !isDefaultView &&
           suppliers.length > 0 &&
           filteredSuppliers.length === 0 ? (
             <NoResults
@@ -354,7 +363,9 @@ export function SupplierDirectory() {
             />
           ) : null}
 
-          {status === "ready" && filteredSuppliers.length > 0 ? (
+          {status === "ready" &&
+          !isDefaultView &&
+          filteredSuppliers.length > 0 ? (
             <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
               {filteredSuppliers.map((supplier) => (
                 <SupplierCard
@@ -363,7 +374,6 @@ export function SupplierDirectory() {
                   isFavorite={favorites.has(String(supplier.id))}
                   onToggleFavorite={toggleFavorite}
                   onCopy={handleCopy}
-                  onEdit={openEditForm}
                   onOpenReviews={openReviews}
                   onOpenClaim={openClaim}
                 />
@@ -376,11 +386,7 @@ export function SupplierDirectory() {
       <BemFooter />
 
       {formOpen ? (
-        <SupplierFormModal
-          supplier={editingSupplier}
-          onClose={closeForm}
-          onSaved={handleSaved}
-        />
+        <SupplierFormModal onClose={closeForm} onSaved={handleSaved} />
       ) : null}
 
       {reviewsDrawer ? (
