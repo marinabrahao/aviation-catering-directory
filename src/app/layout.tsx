@@ -16,10 +16,10 @@ const lora = Lora({
 
 export const metadata: Metadata = {
   title: {
-    default: "Bem Cabin Systems",
-    template: "%s · Bem Cabin Systems",
+    default: "Bem Cabin Solutions",
+    template: "%s · Bem Cabin Solutions",
   },
-  applicationName: "Bem Cabin Systems",
+  applicationName: "Bem Cabin Solutions",
   icons: {
     icon: [{ url: "/brand-icon.jpeg", type: "image/jpeg" }],
     apple: [{ url: "/brand-icon.jpeg", type: "image/jpeg" }],

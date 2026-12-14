@@ -18,6 +18,7 @@ import { SupplierFormModal } from "@/components/supplier-form-modal";
 import { useFavorites } from "@/hooks/use-favorites";
 import { copyToClipboard } from "@/lib/clipboard";
 import { isCreatorSession } from "@/lib/creator";
+import { supabase } from "@/lib/supabase";
 import {
   fetchSuppliers,
   formatSupplierContact,
@@ -51,6 +52,7 @@ export function SupplierDirectory() {
     useState<ReviewsDrawerState | null>(null);
   const [claimSupplier, setClaimSupplier] = useState<Supplier | null>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const lastLoggedSearch = useRef<string | null>(null);
 
   const loadSuppliers = useCallback(async () => {
     try {
@@ -258,6 +260,53 @@ export function SupplierDirectory() {
   // Favorites are creator-only: non-creators never see the toggle, and the
   // store itself refuses writes without a creator session (use-favorites.ts).
   const canFavorite = isCreatorSession();
+
+  // Silent, debounced search logging (analytics only — zero UI impact).
+  // Logs complete queries 1.5s after typing stops, never individual keystrokes.
+  useEffect(() => {
+    const client = supabase;
+
+    if (!client || status !== "ready") {
+      return;
+    }
+
+    const trimmedQuery = search.trim();
+
+    if (trimmedQuery.length < 2) {
+      return;
+    }
+
+    const logKey = `${trimmedQuery.toLowerCase()}::${regionFilter}`;
+
+    // Skip logging the exact same query + region twice in a row (session).
+    if (lastLoggedSearch.current === logKey) {
+      return;
+    }
+
+    const timeout = window.setTimeout(() => {
+      if (lastLoggedSearch.current === logKey) {
+        return;
+      }
+
+      lastLoggedSearch.current = logKey;
+
+      // Fire-and-forget: no .select() so PostgREST returns minimal;
+      // wrapped silently so blocked analytics never surface errors.
+      void (async () => {
+        try {
+          await client.from("search_logs").insert({
+            query: trimmedQuery,
+            results_count: filteredSuppliers.length,
+            region: regionFilter,
+          });
+        } catch {
+          // Silent: analytics must never affect the directory.
+        }
+      })();
+    }, 1500);
+
+    return () => window.clearTimeout(timeout);
+  }, [search, regionFilter, filteredSuppliers.length, status]);
 
   const clearFilters = useCallback(() => {
     setSearch("");

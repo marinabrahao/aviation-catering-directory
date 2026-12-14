@@ -1,4 +1,4 @@
-# Bem Cabin Systems
+# Bem Cabin Solutions
 
 Executive aviation cabin operations and crew management. The app brings flight and manifest overview, a live catering supplier directory, cabin SOPs, and flight readiness into one calm, crew-first workspace.
 

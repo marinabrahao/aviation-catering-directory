@@ -1,4 +1,4 @@
--- Bem Cabin Systems GDPR / listing-request support
+-- Bem Cabin Solutions GDPR / listing-request support
 -- Run this once in the Supabase SQL editor before using the claim/removal flow.
 
 alter table public.supplier_updates

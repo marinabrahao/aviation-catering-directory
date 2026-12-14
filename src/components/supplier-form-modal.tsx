@@ -170,7 +170,7 @@ export function SupplierFormModal({ onClose, onSaved }: SupplierFormModalProps) 
         <div className="flex items-start justify-between gap-4 border-b border-line px-6 py-5 sm:px-8 sm:py-6">
           <div>
             <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-bronze">
-              Bem Cabin Systems
+              Bem Cabin Solutions
             </p>
             <h2
               id="supplier-form-title"

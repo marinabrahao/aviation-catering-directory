@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Bem Cabin Systems",
+    name: "Bem Cabin Solutions",
     short_name: "Bem",
     start_url: "/",
     display: "standalone",

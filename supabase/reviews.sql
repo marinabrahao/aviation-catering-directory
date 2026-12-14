@@ -1,4 +1,4 @@
--- Bem Cabin Systems community reviews
+-- Bem Cabin Solutions community reviews
 -- Run this once in the Supabase SQL editor before running
 -- scripts/migrate-notes-to-reviews.mjs.
 --

@@ -19,7 +19,7 @@ export function BemHeader({ title }: BemHeaderProps) {
         </div>
 
         <div className="flex min-w-0 justify-end">
-          <img src="/bem-logo.png" alt="Bem Cabin Systems" className="h-9 w-auto" />
+          <img src="/bem-logo.png" alt="Bem Cabin Solutions" className="h-9 w-auto" />
         </div>
       </div>
     </header>
