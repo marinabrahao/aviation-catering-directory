@@ -405,7 +405,7 @@ export function SupplierDirectory() {
           {status === "ready" && isDefaultView ? (
             <div className="min-h-[380px] flex flex-col items-center justify-center pointer-events-none select-none">
               <Image
-                src="/bem-logo.png"
+                src="/bem-logo-solutions.svg"
                 alt=""
                 aria-hidden="true"
                 width={800}
