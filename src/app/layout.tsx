@@ -19,8 +19,6 @@ export const metadata: Metadata = {
     default: "Bem Cabin Systems",
     template: "%s · Bem Cabin Systems",
   },
-  description:
-    "Cabin operations, crew coordination, and supplier management for executive aviation.",
   applicationName: "Bem Cabin Systems",
   icons: {
     icon: [{ url: "/brand-icon.jpeg", type: "image/jpeg" }],

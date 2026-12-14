@@ -24,6 +24,7 @@ import type { Supplier } from "@/lib/types";
 type SupplierCardProps = {
   supplier: Supplier;
   isFavorite: boolean;
+  canFavorite: boolean;
   onToggleFavorite: (id: string) => void;
   onCopy: (supplier: Supplier) => void;
   onCopyEmail: (email: string) => void;
@@ -40,6 +41,7 @@ const solidButtonClass =
 export function SupplierCard({
   supplier,
   isFavorite,
+  canFavorite,
   onToggleFavorite,
   onCopy,
   onCopyEmail,
@@ -100,24 +102,26 @@ export function SupplierCard({
             ) : null}
           </button>
 
-          <button
-            type="button"
-            onClick={() => onToggleFavorite(String(supplier.id))}
-            aria-label={
-              isFavorite
-                ? `Remove ${supplier.name} from saved suppliers`
-                : `Save ${supplier.name}`
-            }
-            aria-pressed={isFavorite}
-            className="flex h-9 w-9 items-center justify-center rounded-full text-muted transition hover:bg-sand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
-          >
-            <Star
-              className={`h-[19px] w-[19px] transition ${
-                isFavorite ? "fill-coral text-coral" : ""
-              }`}
-              strokeWidth={1.6}
-            />
-          </button>
+          {canFavorite ? (
+            <button
+              type="button"
+              onClick={() => onToggleFavorite(String(supplier.id))}
+              aria-label={
+                isFavorite
+                  ? `Remove ${supplier.name} from saved suppliers`
+                  : `Save ${supplier.name}`
+              }
+              aria-pressed={isFavorite}
+              className="flex h-9 w-9 items-center justify-center rounded-full text-muted transition hover:bg-sand hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30"
+            >
+              <Star
+                className={`h-[19px] w-[19px] transition ${
+                  isFavorite ? "fill-coral text-coral" : ""
+                }`}
+                strokeWidth={1.6}
+              />
+            </button>
+          ) : null}
         </div>
       </div>
 

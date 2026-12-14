@@ -1,6 +1,10 @@
 "use client";
 
-import { useCallback, useMemo, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useMemo, useSyncExternalStore } from "react";
+import {
+  isCreatorSession,
+  unlockCreatorFromUrl,
+} from "@/lib/creator";
 
 const FAVORITES_STORAGE_KEY = "bem:favorites";
 const FAVORITES_CHANGE_EVENT = "bem:favorites-changed";
@@ -60,6 +64,15 @@ function getServerSnapshot(): string {
 export function useFavorites() {
   const raw = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
+  useEffect(() => {
+    // Allow the creator to unlock favorites via /?creator_unlock=<passphrase>.
+    // After unlocking, notify subscribers so the UI re-renders with the
+    // creator-only favorite toggle visible.
+    if (unlockCreatorFromUrl()) {
+      window.dispatchEvent(new Event(FAVORITES_CHANGE_EVENT));
+    }
+  }, []);
+
   const favorites = useMemo(() => {
     try {
       const parsed: unknown = JSON.parse(raw);
@@ -77,6 +90,13 @@ export function useFavorites() {
   }, [raw]);
 
   const toggleFavorite = useCallback((id: string) => {
+    // Creator-only mutation guard. This is the ONLY code path that writes the
+    // favorites store, so enforcement lives here — never relying solely on
+    // hiding the button. Non-creator attempts are ignored cleanly.
+    if (!isCreatorSession()) {
+      return false;
+    }
+
     const next = readFavorites();
 
     if (next.has(id)) {
@@ -91,10 +111,11 @@ export function useFavorites() {
         JSON.stringify(Array.from(next)),
       );
     } catch {
-      return;
+      return false;
     }
 
     window.dispatchEvent(new Event(FAVORITES_CHANGE_EVENT));
+    return true;
   }, []);
 
   return { favorites, toggleFavorite };

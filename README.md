@@ -115,3 +115,8 @@ npm run build
 - The supplier directory retains the existing Supabase search, region filters, favorites, add/edit modal, and copy-to-clipboard actions.
 - Each supplier card shows its latest community comment below the contact details and above the action pills. The card links to the reviews drawer, where all comments are listed and crew can post an anonymous or named comment with an optional rating. Comments are also included in directory search.
 
+
+## Favorites (creator-only)
+
+The "mark as favorite" star on supplier cards is restricted to the site creator.`n
+There is no login system yet, so the creator is identified by configuration in `src/lib/creator.ts`: `NEXT_PUBLIC_CREATOR_EMAIL` (default `bemcabinsystems@gmail.com`) and `NEXT_PUBLIC_CREATOR_PASSPHRASE` (default `bem-creator-unlock`). Unlock once per browser by visiting `/?creator_unlock=<passphrase>`. Non-creators never see the star button, and the favorites store (localStorage) refuses writes without a creator session. Favorites have no server endpoint/table today - real multi-user enforcement requires Supabase Auth plus a favorites table with RLS.

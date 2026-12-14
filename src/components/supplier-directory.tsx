@@ -17,6 +17,7 @@ import { SupplierCard } from "@/components/supplier-card";
 import { SupplierFormModal } from "@/components/supplier-form-modal";
 import { useFavorites } from "@/hooks/use-favorites";
 import { copyToClipboard } from "@/lib/clipboard";
+import { isCreatorSession } from "@/lib/creator";
 import {
   fetchSuppliers,
   formatSupplierContact,
@@ -254,6 +255,10 @@ export function SupplierDirectory() {
 
   const isDefaultView = search.trim() === "" && regionFilter === "all";
 
+  // Favorites are creator-only: non-creators never see the toggle, and the
+  // store itself refuses writes without a creator session (use-favorites.ts).
+  const canFavorite = isCreatorSession();
+
   const clearFilters = useCallback(() => {
     setSearch("");
     setRegionFilter("all");
@@ -309,7 +314,7 @@ export function SupplierDirectory() {
         </div>
 
         <div
-          className="mt-4 flex flex-wrap items-center gap-2"
+          className="mt-4 flex items-center gap-2 flex-nowrap overflow-x-auto pb-1 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
           role="group"
           aria-label="Filter suppliers by region"
         >
@@ -322,7 +327,7 @@ export function SupplierDirectory() {
                 type="button"
                 onClick={() => setRegionFilter(option.value)}
                 aria-pressed={isActive}
-                className={`inline-flex h-9 items-center justify-center rounded-full border px-4 text-[13px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30 ${
+                className={`inline-flex h-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full border px-4 text-[13px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze/30 ${
                   isActive
                     ? "border-transparent bg-bem-cool text-white shadow-[0_2px_8px_-4px_rgba(74,124,126,0.5)]"
                     : "border-line bg-white text-muted hover:border-[#d8d1c4] hover:bg-sand hover:text-ink"
@@ -387,6 +392,7 @@ export function SupplierDirectory() {
                   key={String(supplier.id)}
                   supplier={supplier}
                   isFavorite={favorites.has(String(supplier.id))}
+                  canFavorite={canFavorite}
                   onToggleFavorite={toggleFavorite}
                   onCopy={handleCopy}
                   onCopyEmail={handleCopyEmail}

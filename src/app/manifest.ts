@@ -4,8 +4,6 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Bem Cabin Systems",
     short_name: "Bem",
-    description:
-      "Cabin operations, crew coordination, and supplier management for executive aviation.",
     start_url: "/",
     display: "standalone",
     background_color: "#F7F5F0",
