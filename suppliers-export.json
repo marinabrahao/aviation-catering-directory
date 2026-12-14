@@ -1,0 +1,6345 @@
+[
+  {
+    "id": "anchorage-simon-seaforts",
+    "name": "Simon & Seafort's",
+    "city": "Anchorage, AK",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "PANC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "simonandseaforts.com",
+    "notes": "Not bad.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "anchorage-south",
+    "name": "South — restaurant option",
+    "city": "Anchorage, AK",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "PANC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant option noted.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "anchorage-casual",
+    "name": "Casual Encounters / Top Shelf Catering / Kincaid Grill",
+    "city": "Anchorage, AK",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "PANC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Additional Anchorage catering options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "austin-southern-french",
+    "name": "Southern With A French Twist / In Ashley’s Kitchen",
+    "city": "Austin, TX",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "AUS",
+      "EDC",
+      "HYI",
+      "BAZ",
+      "SAT"
+    ],
+    "phone": "(512) 484-5330",
+    "whatsapp": "",
+    "email": "inflight@southernwithafrenchtwist.com",
+    "website": "southernwithafrenchtwist.com/austin-area-in-flight-catering-services",
+    "notes": "Chef Ashley Olson. Also see southernwithafrenchtwist.com/inashleyskitchen.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "austin-la-boujee",
+    "name": "La Boujee Housewife",
+    "city": "Austin, TX",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "AUS",
+      "EDC",
+      "HYI",
+      "BAZ",
+      "SAT"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "laboujeehousewife.com/about",
+    "notes": "Shared for Austin/Augusta VIP requests; custom items such as Texas-shaped butter with hearts.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dc-first-chime",
+    "name": "First Chime",
+    "city": "Baltimore / Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KIAD",
+      "KDCA",
+      "KBWI",
+      "Chantilly"
+    ],
+    "phone": "+1 (240) 575-8447",
+    "whatsapp": "",
+    "email": "orders@firstchime.com",
+    "website": "firstchime.com",
+    "notes": "Young (owner, chef and CFA). Amazing; also recommended for BWI.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "dc-merones",
+    "name": "Merone’s Inflight Catering",
+    "city": "Baltimore / Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KIAD",
+      "KDCA",
+      "KBWI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "catering@merones.com",
+    "website": "merones.com",
+    "notes": "Giuseppe Merone. 24/7 inflight catering serving VA, DC and MD.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "dc-pacific-inflight",
+    "name": "Pacific Inflight",
+    "city": "Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KIAD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "jhecy55@gmail.com",
+    "website": "",
+    "notes": "Chrislin. Backup out of Dulles when First Chime is unavailable; really accommodating.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dc-sky-high",
+    "name": "Sky High",
+    "city": "Baltimore / Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KIAD",
+      "KDCA",
+      "KBWI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Amazing.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "dc-cafe-milano",
+    "name": "Cafe Milano",
+    "city": "Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KIAD",
+      "KDCA",
+      "KBWI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "cafemilano.com",
+    "notes": "Restaurant option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dc-altitude-dining",
+    "name": "Altitude Dining",
+    "city": "Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KIAD",
+      "KDCA",
+      "KBWI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "order@altitudedining.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dc-hamilton-trulucks",
+    "name": "The Hamilton & Truluck’s",
+    "city": "Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KIAD",
+      "KDCA",
+      "KBWI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "boston-ritas",
+    "name": "Rita’s Catering",
+    "city": "Boston, MA / Bedford",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KBED"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "ritascatering.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "boston-kbed",
+    "name": "Boston, MA / Bedford — station note",
+    "city": "Boston, MA / Bedford",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KBED"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Good quality, packaging and presentation; be specific about everything.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "broomfield-blackbelly",
+    "name": "Blackbelly",
+    "city": "Broomfield, CO",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KBJC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "nate@blackbelly.com",
+    "website": "blackbelly.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "calgary-la-belle-graze",
+    "name": "La Belle Graze",
+    "city": "Calgary",
+    "country": "Canada",
+    "region": "North America",
+    "icao_codes": [
+      "CYYC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "labellegraze.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "chicago-rpm",
+    "name": "RPM",
+    "city": "Chicago, IL",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KORD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Best.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "san-jose-universal",
+    "name": "Universal Aviation",
+    "city": "San José, Costa Rica",
+    "country": "Costa Rica",
+    "region": "North America",
+    "icao_codes": [
+      "SJO",
+      "MROC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Check with them for catering / menu options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dfw-savor",
+    "name": "Savor Culinary Services and In-flight Catering",
+    "city": "Dallas / Fort Worth",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "DAL",
+      "DFW",
+      "RBD",
+      "ADS",
+      "FTW",
+      "AFW",
+      "TKI"
+    ],
+    "phone": "(817) 277-3031",
+    "whatsapp": "",
+    "email": "concierge@savorculinaryservices.com",
+    "website": "savorculinaryservices.com/book-in-flight-catering",
+    "notes": "Chef Deb Cantrell. World Cup and custom inflight menus, last-minute turns and special requests.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "denver-plane-simple",
+    "name": "Plane & Simple",
+    "city": "Denver, CO",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "DEN",
+      "APA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Local options and support.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "detroit",
+    "name": "Detroit, MI — station note",
+    "city": "Detroit, MI",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KDTW",
+      "KPTK",
+      "KYIP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "heber-nobile",
+    "name": "Nobile Restaurant",
+    "city": "Heber City, UT",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KHCR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Handler can arrange delivery to the airport.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "honolulu-private-chef",
+    "name": "Local Private Chef",
+    "city": "Honolulu, HI",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "HNL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Noted by DeAnna Curci / Plane & Simple. High quality.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "houston-abbys",
+    "name": "Abby’s Catering",
+    "city": "Houston, TX",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KHOU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "abbyscatering.com",
+    "notes": "Praised for Chilean Sea Bass, fresh ingredients and well-labelled packaging.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "houston-oneills",
+    "name": "O’Neill’s Catering",
+    "city": "Houston, TX",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KHOU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "oneillscatering.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "sun-valley-ida-thai",
+    "name": "Ida Thai",
+    "city": "Idaho / Sun Valley",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KSUN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Used for a last-minute stop with limited time.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "sun-valley-lodge-ram",
+    "name": "Sun Valley Lodge (Gretchens) / The RAM",
+    "city": "Idaho / Sun Valley",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KSUN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "kitchener",
+    "name": "Kitchener — station note",
+    "city": "Kitchener",
+    "country": "Canada",
+    "region": "North America",
+    "icao_codes": [
+      "CYKF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "vegas-aoc",
+    "name": "AOC Las Vegas",
+    "city": "Las Vegas, NV",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KLAS",
+      "KVGT",
+      "KHND"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "aoclasvegas.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "vegas-culinary-aviators",
+    "name": "Culinary Aviators",
+    "city": "Las Vegas, NV",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KLAS",
+      "KVGT",
+      "KHND"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "culinaryaviators.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "vegas-korean-bbq",
+    "name": "Korean BBQ options",
+    "city": "Las Vegas, NV",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KLAS",
+      "KVGT",
+      "KHND"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "yelp.to/m09VT4VGYE",
+    "notes": "Additional option: yelp.to/0UxtvalcXR.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "la-stevies",
+    "name": "Stevie’s Inflight",
+    "city": "Los Angeles / Van Nuys",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KVNY",
+      "KLAX",
+      "KSNA",
+      "KBUR",
+      "KLGB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "steviesinflight.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "la-vitales",
+    "name": "Vitale’s",
+    "city": "Los Angeles / Van Nuys",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KVNY",
+      "KLAX",
+      "KSNA",
+      "KBUR",
+      "KLGB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "inflightcateringbydebbie2gmail.com",
+    "website": "",
+    "notes": "Also covers NY, Long Island and the Hamptons.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "la-air-gourmet",
+    "name": "Air Gourmet",
+    "city": "Los Angeles / Van Nuys",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KVNY",
+      "KLAX",
+      "KSNA",
+      "KBUR",
+      "KLGB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "air-gourmet.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "la-fly-cuisine",
+    "name": "Fly Cuisine",
+    "city": "Los Angeles / Van Nuys",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KVNY",
+      "KLAX",
+      "KSNA",
+      "KBUR",
+      "KLGB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "flycuisine.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "la-matiz",
+    "name": "Matiz Cuisine",
+    "city": "Los Angeles / Van Nuys",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KVNY",
+      "KLAX",
+      "KSNA",
+      "KBUR",
+      "KLGB"
+    ],
+    "phone": "661-495-7599",
+    "whatsapp": "",
+    "email": "",
+    "website": "matizcuisine.com/private-aviation",
+    "notes": "Chef Jimmy Matiz (@matizcuisine / @chefmatiz). Fine-dining, chef-driven inflight catering covering VNY, LAX, SNA, BUR and LGB.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "la-farm-table",
+    "name": "Farm Table",
+    "city": "Los Angeles / Van Nuys",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KVNY",
+      "KLAX",
+      "KSNA",
+      "KBUR",
+      "KLGB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "farmtableinc.com/food-menu",
+    "notes": "Sandwich / early-departure option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "la-plane-simple",
+    "name": "Plane & Simple",
+    "city": "Los Angeles / Van Nuys",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KVNY",
+      "KLAX",
+      "KSNA",
+      "KBUR",
+      "KLGB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "hello@plane-simple.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "maui-twin-engines",
+    "name": "Twin Engines",
+    "city": "Maui, HI",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "OGG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Local option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "mexico-luis-garcia",
+    "name": "Luis García (ACW México / Air Culinaire)",
+    "city": "Mexico City / Toluca",
+    "country": "Mexico",
+    "region": "North America",
+    "icao_codes": [
+      "MMSM",
+      "MMTO"
+    ],
+    "phone": "+52 55 1235 7773",
+    "whatsapp": "",
+    "email": "lagonzalez@airculinaire.com",
+    "website": "",
+    "notes": "Praised for assisting with catering/restaurants and FBO storage in Toluca/Mexico City.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-fly-guys",
+    "name": "Fly Guys Catering",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Flyguyscatering@gmail.com",
+    "website": "flyguyscatering.com",
+    "notes": "Sloan. Boutique/private-chef style owned by a CFA; recommended for last-minute platters, FLL and general catering.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-pickled-beet",
+    "name": "The Pickled Beet",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "(305) 388-3536",
+    "whatsapp": "",
+    "email": "Customerservice@thepickledbeet.com",
+    "website": "thepickledbeet.com/in-flight-catering",
+    "notes": "Chef Liz Willard. Covers MIA, FLL, FXE, OPF, TMB, HWO and PBI.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-nobu",
+    "name": "Nobu",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Great packaging and service.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-silver-lining",
+    "name": "Silver Lining Inflight Catering",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "+1 (954) 917-1020",
+    "whatsapp": "",
+    "email": "info@silverlininginflightcatering.com",
+    "website": "silverlininginflightcatering.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-air-culinaire",
+    "name": "Air Culinaire Worldwide",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "+1 (800) 247-2433",
+    "whatsapp": "",
+    "email": "orders@airculinaire.com",
+    "website": "",
+    "notes": "Good for restaurant pickups.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-nuhma",
+    "name": "Nuhma",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "nuhmainflight.com",
+    "notes": "Warning: watch out for broker lookalike Numaya Jet Catering.",
+    "operational_note": "",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-ggs",
+    "name": "GG’s (Hollywood Beach)",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-silan",
+    "name": "Silan",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Glatt Kosher option; check Saturday/Shabbat hours.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "miami-station",
+    "name": "Miami station note",
+    "city": "Miami / South Florida",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KOPF",
+      "KMIA",
+      "KFLL",
+      "KFXE",
+      "KTMB",
+      "KHWO",
+      "KPBI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Self-catering via local restaurants/Uber Eats is common; many FBOs are strict on outside food.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "milwaukee",
+    "name": "Milwaukee, WI — station note",
+    "city": "Milwaukee, WI",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KMKE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "montreal-mimi-mw",
+    "name": "Mimi / MW Catering",
+    "city": "Montreal",
+    "country": "Canada",
+    "region": "North America",
+    "icao_codes": [
+      "CYUL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "mwcatering.ca/home",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "montreal-chef-james",
+    "name": "Chef James Mitchell",
+    "city": "Montreal",
+    "country": "Canada",
+    "region": "North America",
+    "icao_codes": [
+      "CYUL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "chefjamesmitchell.com/private-jet-catering-montreal",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "morgantown",
+    "name": "Morgantown, WV — station note",
+    "city": "Morgantown, WV",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KMGW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "nantucket-island-kitchen",
+    "name": "Island Kitchen",
+    "city": "Nantucket, MA",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KACK"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "inflight@islandkitchen.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nantucket-cru-millies",
+    "name": "Cru and Millie’s",
+    "city": "Nantucket, MA",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KACK"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "new-orleans",
+    "name": "New Orleans, LA — station note",
+    "city": "New Orleans, LA",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KMSY",
+      "KNEW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "ny-gourmet-inflight",
+    "name": "Gourmet Inflight Catering",
+    "city": "New York — Teterboro / White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB",
+      "KHPN"
+    ],
+    "phone": "(201) 460-0777",
+    "whatsapp": "",
+    "email": "",
+    "website": "gourmetinflightcatering.com",
+    "notes": "24/7.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-nuhma",
+    "name": "Nuhma",
+    "city": "New York — Teterboro / White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB",
+      "KHPN"
+    ],
+    "phone": "212-673-1806",
+    "whatsapp": "",
+    "email": "Orders@nuhmanyc.com",
+    "website": "nuhmamyc.com",
+    "notes": "Also nuhmainflight.com. Mixed feedback; one bad experience reported out of TEB in Sept 2026.",
+    "operational_note": "",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-rolas",
+    "name": "Rola’s Kitchen",
+    "city": "New York — Teterboro / White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB",
+      "KHPN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "rolasmediterranean.com/our-mediterranean-menu",
+    "notes": "Middle Eastern food out of KTEB.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-plane-simple",
+    "name": "Plane & Simple",
+    "city": "New York — Teterboro / White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB",
+      "KHPN"
+    ],
+    "phone": "732-664-1407",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Pickups, last-minute changes, NY club sandwich/meat-and-veg requests and KHPN catering.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-vitales",
+    "name": "Vitale’s",
+    "city": "New York — Teterboro / White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB",
+      "KHPN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "inflightcateringbydebbie2gmail.com",
+    "website": "",
+    "notes": "Recommended for TEB and Long Island / Hamptons.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-executive-cuisine",
+    "name": "Executive Cuisine",
+    "city": "New York — Teterboro / White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB",
+      "KHPN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Reasonably priced with strong packaging and taste.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-rudys",
+    "name": "Rudy’s Catering",
+    "city": "New York — Teterboro / White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Negative review (“that was bad”) out of Teterboro (KTEB). Avoid.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-khpn-lunch",
+    "name": "KHPN lunch options",
+    "city": "New York — White Plains",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KHPN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Trattoria 632 (ask for Will), Fortina (pizza/salads, delivers), Citarella, Wildacre, Le Pain Quotidien.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "ny-kteb-steakhouses",
+    "name": "KTEB steakhouses",
+    "city": "New York — Teterboro",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KTEB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Morton’s Steakhouse (Hackensack), Ruth’s Chris (Paramus), The Capital Grille (Paramus).",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "sfo-jetfinity",
+    "name": "Jetfinity",
+    "city": "San Francisco / San Jose",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KSFO",
+      "KOAK",
+      "KSJC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "SFO contact: Mon Ceri.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "sjc-greek",
+    "name": "Evvia / Taverna",
+    "city": "San Francisco / San Jose",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KSJC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "evvia.net",
+    "notes": "SJC Greek food. Taverna: tavernarestaurant.net.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "san-luis-potosi-local",
+    "name": "Local restaurant / snack option near airport",
+    "city": "San Luis Potosí",
+    "country": "Mexico",
+    "region": "North America",
+    "icao_codes": [
+      "SLP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Local option noted.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "seattle-traveling-chef",
+    "name": "The Traveling Chef",
+    "city": "Seattle, WA",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KSEA",
+      "KBFI",
+      "KPAE"
+    ],
+    "phone": "(206) 915-1990",
+    "whatsapp": "",
+    "email": "Madeline@atravelingchef.com",
+    "website": "atravelingchef.com/inflight-catering",
+    "notes": "Chef Madeline Winfield. World Cup and custom inflight menus.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "seattle-arista",
+    "name": "Arista Catering Seattle",
+    "city": "Seattle, WA",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KSEA",
+      "KBFI",
+      "KPAE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "cateringseattle.com",
+    "notes": "NetJets’ preferred caterer in SEA.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "seattle-gayle-orth",
+    "name": "Gayle Orth",
+    "city": "Seattle, WA",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KSEA",
+      "KBFI",
+      "KPAE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Loved by crew, though does not take holiday orders.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "wilmington-about-table",
+    "name": "About the Table Inflight Dining",
+    "city": "Wilmington, DE / Philadelphia",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KILG",
+      "KPHL",
+      "KPNE",
+      "KTTN"
+    ],
+    "phone": "(302) 365-0143",
+    "whatsapp": "",
+    "email": "inflight@aboutthetable.com",
+    "website": "aboutthetable.com/in-flight-catering",
+    "notes": "Chef Bianca Russano. World Cup and custom inflight menus.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "williston",
+    "name": "Williston, ND — station note",
+    "city": "Williston, ND",
+    "country": "United States",
+    "region": "North America",
+    "icao_codes": [
+      "KXWA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "antigua-dark-wing",
+    "name": "Dark Wing Inflight & Inflight Chef Delight",
+    "city": "Antigua",
+    "country": "Antigua and Barbuda",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "TAPA",
+      "ANU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Flagged as brokers; avoid.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "barbados-flying-seahorse",
+    "name": "Flying Seahorse",
+    "city": "Barbados / Sint Maarten",
+    "country": "Barbados",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "TBPB",
+      "TNCM"
+    ],
+    "phone": "+59 (0) 690 888 156",
+    "whatsapp": "+33 6 43 53 86 19",
+    "email": "inflight@the-flying-seahorse.com",
+    "website": "flyingseahorse.com",
+    "notes": "Headquartered in Sint Maarten with regional Caribbean/Nassau operations; praised in TNCM (“fantastic”) and mentioned for Barbados.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "barbados-island-queens",
+    "name": "Island Queens Catering",
+    "city": "Barbados",
+    "country": "Barbados",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "TBPB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Question raised over whether it is a scam/ghost company.",
+    "operational_note": "",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "bogota",
+    "name": "Bogotá — station note",
+    "city": "Bogotá",
+    "country": "Colombia",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SKBO"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "salvador-fasano",
+    "name": "Fasano",
+    "city": "Salvador",
+    "country": "Brazil",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SBSV"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Used in Salvador.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "salvador-hotel",
+    "name": "Salvador hotel option",
+    "city": "Salvador",
+    "country": "Brazil",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SBSV"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Nicest option noted; bring extra containers.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "navegantes",
+    "name": "Navegantes — station note",
+    "city": "Navegantes",
+    "country": "Brazil",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SBNF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Station note.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires — station note",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SAEZ",
+      "SABE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Fiji water sourcing noted.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "cabo-san-lucas",
+    "name": "Cabo San Lucas — station note",
+    "city": "Cabo San Lucas",
+    "country": "Mexico",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "MMSL",
+      "MMSD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Kid-friendly restaurant catering requested.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "la-romana-pitiri",
+    "name": "Pitiri",
+    "city": "La Romana / Casa de Campo",
+    "country": "Dominican Republic",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "MDLR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "pitiri.com",
+    "notes": "Really nice.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "lima-la-mar",
+    "name": "La Mar Restaurante",
+    "city": "Lima",
+    "country": "Peru",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SPJC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Absolutely amazing!",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "nassau-four-seasons",
+    "name": "Four Seasons Hotel",
+    "city": "Nassau",
+    "country": "Bahamas",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "MYNN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nassau-island-house",
+    "name": "The Island House",
+    "city": "Nassau",
+    "country": "Bahamas",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "MYNN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nassau-tony-pinder",
+    "name": "Tony Pinder",
+    "city": "Nassau",
+    "country": "Bahamas",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "MYNN"
+    ],
+    "phone": "+1 (242) 438-2160",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Former driver who started a catering company.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "panama-santa-maria",
+    "name": "The Santa Maria, a Luxury Collection Hotel & Golf Resort",
+    "city": "Panama City",
+    "country": "Panama",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "MPTO"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Delivers to FBO; F&B manager very helpful.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "quito-marriott",
+    "name": "Marriott Quito",
+    "city": "Quito",
+    "country": "Ecuador",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SEQM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Chef Diego no longer there; updated chef contact on file.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "san-cristobal-giuseppe",
+    "name": "Giuseppe",
+    "city": "San Cristóbal",
+    "country": "Ecuador",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SEST"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Works directly with Jet Handling.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "santiago-fly-high",
+    "name": "Fly High (at Aviasur FBO)",
+    "city": "Santiago",
+    "country": "Chile",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SCEL",
+      "SCL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Good for breakfast items.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "santiago-ritz",
+    "name": "The Ritz-Carlton",
+    "city": "Santiago",
+    "country": "Chile",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SCEL",
+      "SCL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Crew hotel; did a great job.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "sao-paulo-marcias",
+    "name": "Marcia’s Catering",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "SBGR",
+      "SBSP"
+    ],
+    "phone": "+55 11 5035-0981 / +55 11 5031-0981",
+    "whatsapp": "",
+    "email": "luiz.lopes@marciascatering.com.br",
+    "website": "marciascatering.com.br",
+    "notes": "Luiz Lopes. Awesome.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "st-kitts-gourmet-galley",
+    "name": "The Gourmet Galley",
+    "city": "St. Kitts",
+    "country": "Saint Kitts and Nevis",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "TKPK"
+    ],
+    "phone": "+1 869-763-1536 / +1 869-762-4400",
+    "whatsapp": "",
+    "email": "admin@thegourmetgalley.net",
+    "website": "thegourmetgalley.net",
+    "notes": "Fresh same-day food delivered warm to aircraft; praised for communication and quality.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "st-thomas-chef-bishop",
+    "name": "Chef M Bishop (Marshall Bishop)",
+    "city": "St. Thomas, USVI",
+    "country": "United States Virgin Islands",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "TIST"
+    ],
+    "phone": "+1 (305) 297-6752",
+    "whatsapp": "",
+    "email": "chefmbishop@gmail.com",
+    "website": "chefmbishop.com",
+    "notes": "Recommended as a caterer/private chef out of St. Thomas rather than a restaurant.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "tortola-numaya",
+    "name": "Numaya Jet Catering",
+    "city": "Tortola, BVI",
+    "country": "British Virgin Islands",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "TUPJ"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Spain-based; also operating under Airwise Corporate compagnie, Beausoleil, France. Strongly blacklisted for acting as a broker, incomplete/incorrect orders, high prices and ghosting after mistakes.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "trinidad",
+    "name": "Trinidad & Tobago — station note",
+    "city": "Trinidad & Tobago",
+    "country": "Trinidad and Tobago",
+    "region": "Caribbean, Central & South America",
+    "icao_codes": [
+      "TTPP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "ams-galley-cuisine",
+    "name": "Galley Cuisine",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "icao_codes": [
+      "EHAM"
+    ],
+    "phone": "+31 6 52 31 87 58",
+    "whatsapp": "",
+    "email": "holland@galleycuisine.com",
+    "website": "galleycuisine.com",
+    "notes": "Also praised for EBBR Brussels.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "ams-fine-dine-air",
+    "name": "Fine Dine Air",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "icao_codes": [
+      "EHAM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@finedineair.com",
+    "website": "finedineair.com",
+    "notes": "Contact: Viki.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "ams-aerochef",
+    "name": "Aerochef",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "icao_codes": [
+      "EHAM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Listed option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "ams-lihi",
+    "name": "Lihi Catering",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "icao_codes": [
+      "EHAM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Private chef option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "antwerp-fa",
+    "name": "Antwerp-based FA contact",
+    "city": "Antwerp",
+    "country": "Belgium",
+    "region": "Europe",
+    "icao_codes": [
+      "EBAW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "“Always order with him.”",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "athens-sofitel",
+    "name": "Sofitel Athens Airport",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "icao_codes": [
+      "LGAV"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Aggelos.NIKITOPOULOS@sofitel.com",
+    "website": "",
+    "notes": "Contact Aggelos Nikitopoulos. Right next to airport; request through handler and CC Aggelos; well-liked for VVIP flights.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "athens-executive",
+    "name": "Executive Catering Services",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "icao_codes": [
+      "LGAV"
+    ],
+    "phone": "+30 (22990) 42933",
+    "whatsapp": "",
+    "email": "info@executivecateringservices.gr",
+    "website": "executivecateringservices.gr",
+    "notes": "Recommended over Newrest; call directly rather than emailing; delivers to airport.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "athens-newrest",
+    "name": "Newrest",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "icao_codes": [
+      "LGAV"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Official airport caterer often via handler Pandair; mixed views. Good for traditional Greek souvlaki, though some prefer Executive Catering Services.",
+    "operational_note": "",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "athens-karamanlidika",
+    "name": "Karamanlidika",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "icao_codes": [
+      "LGAV"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bari",
+    "name": "Bari — station note",
+    "city": "Bari",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIBD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "barcelona-la-suissa",
+    "name": "La Suissa",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "cateringsuissa.com",
+    "notes": "Good quality/prices; kitchen ~10 minutes from Executive Terminal.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-garnatxa",
+    "name": "Garnatxa Catering",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "garnatxacatering.es",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-sacha",
+    "name": "Pastelería Sacha",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "pasteleriasacha.com/catering",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-demasie",
+    "name": "Demasie",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Near Via Laietana. Fresh scratch-baked cookies daily.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-botafumeiro",
+    "name": "Botafumeiro",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant option praised for quality/food.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-air-chef",
+    "name": "Air Chef",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Listed option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-escriva",
+    "name": "Escrivà",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Slightly more expensive.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-mallorca",
+    "name": "Pastelería Mallorca",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "pasteleria-mallorca.com/tienda",
+    "notes": "Sandwiches, pastries, jamón ibérico and smoked salmon; delivers to terminal for ~€15.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-nomomoto",
+    "name": "Nomomoto",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Japanese restaurant option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-pirenaicas",
+    "name": "Mantequerías Pirenaicas",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Pinchos de tortilla; reserve a day ahead.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "barcelona-setoma",
+    "name": "Setoma & Maestro Jet Catering",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEBL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Poor quality reported from Setoma; Maestro Jet Catering flagged as acting as a broker outsourcing to Setoma.",
+    "operational_note": "",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "basel",
+    "name": "Basel — station note",
+    "city": "Basel",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LFSB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Dry cleaning/laundry near Basel for Hermès blanket noted.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "belfast-viola",
+    "name": "Viola Inflight",
+    "city": "Belfast",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGAC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "violainflight.co.uk",
+    "notes": "",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "bergen",
+    "name": "Bergen — station note",
+    "city": "Bergen",
+    "country": "Norway",
+    "region": "Europe",
+    "icao_codes": [
+      "ENBR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "berlin-passionfood",
+    "name": "Passionfood Catering",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "passionfoodcatering.de",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bodrum-sakhalin",
+    "name": "Sakhalin Restaurant",
+    "city": "Bodrum",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTFE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Great experience noted.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "bodrum-doco",
+    "name": "Do&Co",
+    "city": "Bodrum",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTFE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Istanbul.Planlama@doco.com.tr",
+    "website": "",
+    "notes": "Mixed reviews.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bodrum-marmara",
+    "name": "The Marmara Hotel",
+    "city": "Bodrum",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTFE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Double-check board clearance.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bordeaux-roxane",
+    "name": "Roxane / Cabin Services",
+    "city": "Bordeaux / Southwest France",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFBD",
+      "LFBZ",
+      "LFBP",
+      "LFBT",
+      "LESO",
+      "LEPP",
+      "LEVT",
+      "LEBB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "cabin.services",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bordeaux-vip-fa",
+    "name": "VIP FA & Catering Partner",
+    "city": "Bordeaux / Southwest France",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFBD",
+      "LFBZ",
+      "LFBP",
+      "LFBT",
+      "LESO",
+      "LEPP",
+      "LEVT",
+      "LEBB"
+    ],
+    "phone": "",
+    "whatsapp": "+33 7 88 95 42 22",
+    "email": "",
+    "website": "",
+    "notes": "Delivers across Biarritz (LFBZ), Bordeaux (LFBD), Pau (LFBP), Lourdes (LFBT), San Sebastián (LESO), Pamplona (LEPP), Vitoria (LEVT) and Bilbao (LEBB).",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "bremen",
+    "name": "Bremen — station note",
+    "city": "Bremen",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "bristol-signature",
+    "name": "Signature Jet Catering",
+    "city": "Bristol",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "signaturejetcatering.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "brussels-av8or",
+    "name": "The Av8or",
+    "city": "Brussels",
+    "country": "Belgium",
+    "region": "Europe",
+    "icao_codes": [
+      "EBBR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Best reviews.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "brussels-chefonflight",
+    "name": "ChefOnFlight",
+    "city": "Brussels",
+    "country": "Belgium",
+    "region": "Europe",
+    "icao_codes": [
+      "EBBR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "CHEFONFLIGHT@outlook.be",
+    "website": "chefonflight.com",
+    "notes": "2nd choice; only works with ExecuJet FBO.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "brussels-galley-cuisine",
+    "name": "Galley Cuisine",
+    "city": "Brussels",
+    "country": "Belgium",
+    "region": "Europe",
+    "icao_codes": [
+      "EBBR"
+    ],
+    "phone": "+31 6 52 31 87 58",
+    "whatsapp": "",
+    "email": "holland@galleycuisine.com",
+    "website": "galleycuisine.com",
+    "notes": "Strong reviews (“super great”, passengers loved it).",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "brussels-crowne-plaza",
+    "name": "Crowne Plaza",
+    "city": "Brussels",
+    "country": "Belgium",
+    "region": "Europe",
+    "icao_codes": [
+      "EBBR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Average reviews.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "budapest-jet",
+    "name": "Jet Catering",
+    "city": "Budapest",
+    "country": "Hungary",
+    "region": "Europe",
+    "icao_codes": [
+      "LHBP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "order@jetcateringbp.com",
+    "website": "jetcateringeu.com",
+    "notes": "Main caterer in Budapest; praised as very experienced and professional.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "budapest-cloud-culinary",
+    "name": "Cloud Culinary Catering",
+    "city": "Budapest",
+    "country": "Hungary",
+    "region": "Europe",
+    "icao_codes": [
+      "LHBP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Advised against.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "chambery-absolute",
+    "name": "Absolute Taste (Chambéry) and Eventys (Grenoble)",
+    "city": "Chambéry & Grenoble",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFLB",
+      "LFLS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Regional catering options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "chisinau-radisson",
+    "name": "Radisson Blu Leogrand and Mangal Restaurant",
+    "city": "Chișinău",
+    "country": "Moldova",
+    "region": "Europe",
+    "icao_codes": [
+      "LUKK"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel and restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "copenhagen",
+    "name": "Copenhagen & Roskilde — station note",
+    "city": "Copenhagen & Roskilde",
+    "country": "Denmark",
+    "region": "Europe",
+    "icao_codes": [
+      "EKCH",
+      "EKRK"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "corsica-sky-cucina",
+    "name": "Sky Cucina",
+    "city": "Corsica — Figari & Bastia",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFKF",
+      "LFKB"
+    ],
+    "phone": "+33 6 27 61 50 96",
+    "whatsapp": "",
+    "email": "Ifkfcatering@skycucina.com",
+    "website": "",
+    "notes": "Delivers to Figari and Bastia (€500 delivery fee to Bastia); be specific on portions and packaging.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "corsica-monoprix",
+    "name": "Monoprix (Bastia)",
+    "city": "Corsica — Bastia",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFKB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Self-catering option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "cyprus-panos",
+    "name": "Panos Steakhouse / Panos Aviation Catering",
+    "city": "Cyprus — Larnaca & Paphos",
+    "country": "Cyprus",
+    "region": "Europe",
+    "icao_codes": [
+      "LCLK",
+      "LCPH"
+    ],
+    "phone": "+357 99 860200",
+    "whatsapp": "",
+    "email": "info@panossteakhouse.com",
+    "website": "",
+    "notes": "Delivers to airport (minimum 8 hours notice), Russian and custom dishes; cooperates with a Glatt Kosher restaurant.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "cyprus-skylink",
+    "name": "Skylink",
+    "city": "Cyprus — Larnaca & Paphos",
+    "country": "Cyprus",
+    "region": "Europe",
+    "icao_codes": [
+      "LCLK",
+      "LCPH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "flightops@skylink.com.cy",
+    "website": "",
+    "notes": "Sky Dining Service.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dublin-riva",
+    "name": "Cafe Riva / Riva Catering",
+    "city": "Dublin",
+    "country": "Ireland",
+    "region": "Europe",
+    "icao_codes": [
+      "EIDW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@caferiva.ie",
+    "website": "riva-catering.ie",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dubrovnik",
+    "name": "Dubrovnik — station note",
+    "city": "Dubrovnik",
+    "country": "Croatia",
+    "region": "Europe",
+    "icao_codes": [
+      "LDDU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Check with handler, watch for apparent single-operator/multi-brand setups, or pick up from restaurants in Cavtat/Dubrovnik if time allows.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "dundee-freshjet",
+    "name": "FreshJet",
+    "city": "Dundee & Inverness",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGPN",
+      "EGPE"
+    ],
+    "phone": "01382 640067 / 07817 119006",
+    "whatsapp": "",
+    "email": "info@freshjet.co.uk",
+    "website": "",
+    "notes": "Airside/direct to aircraft; accommodating.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "dusseldorf-carlos",
+    "name": "Carlos Aviation Catering",
+    "city": "Düsseldorf",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "inflight-catering.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "florence-scaletta",
+    "name": "La Scaletta",
+    "city": "Florence",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIRQ"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "lascalettajetcatering.com",
+    "notes": "Contact: Dino Ricci.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "frankfurt",
+    "name": "Frankfurt — station note",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Options other than Carlos Aviation requested.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "gdansk-skychef",
+    "name": "SkyChef",
+    "city": "Gdansk",
+    "country": "Poland",
+    "region": "Europe",
+    "icao_codes": [
+      "EPGD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "order@skychef.eu",
+    "website": "skychef.eu",
+    "notes": "Fantastic catering in Gdansk.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "geneva-absolute",
+    "name": "Absolute Taste",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSGG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "absolutetastegva@gategroup.com",
+    "website": "",
+    "notes": "Sources from Four Seasons; high express/delivery fees if ordered late or from Zurich.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "geneva-la-reserve",
+    "name": "La Réserve",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSGG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant delivering to airport.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "geneva-bijoux",
+    "name": "Bijoux Catering",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSGG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "High pricing noted.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "geneva-globus",
+    "name": "Globus",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSGG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Provisioning/linens (tablecloths/napkins).",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "genoa-zeffirino",
+    "name": "Zeffirino",
+    "city": "Genoa",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIMJ"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "zeffirino.it",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "hamburg-fischereihafen",
+    "name": "Fischereihafen Restaurant",
+    "city": "Hamburg",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Always TOP.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "helsinki-lumisky",
+    "name": "Lumisky",
+    "city": "Helsinki",
+    "country": "Finland",
+    "region": "Europe",
+    "icao_codes": [
+      "EFHK"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@lumiskycatering.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "iceland-aero-booking",
+    "name": "Aero Booking",
+    "city": "Iceland — Reykjavik / Keflavik / Akureyri",
+    "country": "Iceland",
+    "region": "Europe",
+    "icao_codes": [
+      "RKV",
+      "BIKF",
+      "KEF",
+      "BIAR"
+    ],
+    "phone": "+354 666 0650",
+    "whatsapp": "",
+    "email": "ops@aerobooking.net",
+    "website": "aerobooking.net",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "iceland-dagny",
+    "name": "Dagný & Co.",
+    "city": "Iceland — Reykjavik / Keflavik / Akureyri",
+    "country": "Iceland",
+    "region": "Europe",
+    "icao_codes": [
+      "RKV",
+      "BIKF",
+      "KEF",
+      "BIAR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "alfasaga.is/pages/dagny-co",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "iceland-skylux",
+    "name": "Skylux",
+    "city": "Iceland — Reykjavik / Keflavik / Akureyri",
+    "country": "Iceland",
+    "region": "Europe",
+    "icao_codes": [
+      "RKV",
+      "BIKF",
+      "KEF",
+      "BIAR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "skylux.is",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "iceland-hotels",
+    "name": "The Edition / Sheraton / Hilton Akureyri",
+    "city": "Iceland — Reykjavik / Keflavik / Akureyri",
+    "country": "Iceland",
+    "region": "Europe",
+    "icao_codes": [
+      "RKV",
+      "BIKF",
+      "KEF",
+      "BIAR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel room service is often easier/less messy. Sheraton Keflavik private-jet menu order up to 24 hours out; Hilton Akureyri chef is helpful — explain aircraft prep/packaging clearly.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "istanbul-doco",
+    "name": "Do&Co",
+    "city": "Istanbul / Ankara",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTBA",
+      "IST",
+      "LTAC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Istanbul.Planlama@doco.com.tr / Ankara.planlama@doco.com.tr / ankara.dispatch@doco.com.tr",
+    "website": "",
+    "notes": "Mixed reviews.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "istanbul-high-flying",
+    "name": "High Flying Food",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTBA",
+      "IST"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Orders@highflyingfood.com",
+    "website": "highflyingfood.com",
+    "notes": "Recommended for Istanbul.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "istanbul-st-regis",
+    "name": "St. Regis Istanbul",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTBA",
+      "IST"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Praised; verify FBO rules on outside caterers.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "istanbul-nusr-et",
+    "name": "Nusr-Et (Grand Bazaar)",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTBA",
+      "IST"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "nusr-et.com.tr/en/restaurants/grand-bazaar",
+    "notes": "Check if takeaway is permitted.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "istanbul-arada-odyssey",
+    "name": "Arada Inflight Catering / Odyssey VIP Catering",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTBA",
+      "IST"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "orders@aradainflightcatering.com / catering@odysseyvipcatering.com",
+    "website": "",
+    "notes": "LTBA; pickup required (no aircraft delivery).",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "ankara-bilen",
+    "name": "Bilen Air",
+    "city": "Ankara",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTAC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "esbops@bilenair.com.tr / ops@bilenair.com.tr",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "turkey-operations",
+    "name": "Turkey customs / FBO note",
+    "city": "Istanbul / Ankara",
+    "country": "Turkey",
+    "region": "Europe",
+    "icao_codes": [
+      "LTBA",
+      "IST",
+      "LTAC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Check restrictions before ordering outside catering.",
+    "operational_note": "Outside food/catering is frequently restricted by handling/FBOs or customs (e.g. caviar must go via caterer).",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "kalamata-romanos",
+    "name": "The Romanos, a Luxury Collection Resort, Costa Navarino",
+    "city": "Kalamata",
+    "country": "Greece",
+    "region": "Europe",
+    "icao_codes": [
+      "LGKL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Resort option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "kos",
+    "name": "Kos — station note",
+    "city": "Kos",
+    "country": "Greece",
+    "region": "Europe",
+    "icao_codes": [
+      "LGKO"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Very limited options; work with handler, check hotel options, or bring items in cold storage.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "le-mans-novotel",
+    "name": "Novotel",
+    "city": "Le Mans",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFRM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Standard taste, spill-free packaging.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "lille",
+    "name": "Lille — station note",
+    "city": "Lille",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFQQ"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "lisbon-jose-bengalo",
+    "name": "José Bengalo",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "icao_codes": [
+      "LPPT"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Praised for doing a great job.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "lisbon-four-seasons",
+    "name": "Four Seasons",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "icao_codes": [
+      "LPPT"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "london-hff",
+    "name": "High Flying Food (HFF)",
+    "city": "London — Luton / Farnborough / Biggin Hill / Stansted / Northolt",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Orders@highflyingfood.com",
+    "website": "highflyingfood.com",
+    "notes": "Widely praised for consistency, 24/7 service, last-minute changes and reliability into EGGW, FAB and EGWU.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "london-viola",
+    "name": "Viola Inflight Dining",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "violainflight.co.uk",
+    "notes": "Praised for food, packaging and personal service into EGGW, London and EGWU.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "london-bizjet",
+    "name": "BizJet",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "bizjetuk.com",
+    "notes": "Praised for same-day departures and reliability.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "london-private-flight",
+    "name": "Private Flight Concierge",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "+44 (0) 1279 295925",
+    "whatsapp": "",
+    "email": "order@privateflightconcierge.com",
+    "website": "privateflightconcierge.com",
+    "notes": "Recommended for London.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "london-on-air",
+    "name": "On Air Dining",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Orders@onairdining.com",
+    "website": "onairdining.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "london-deluxe",
+    "name": "Deluxe",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "+44 (0) 1264 358 666",
+    "whatsapp": "",
+    "email": "order@deluxe-uk.com",
+    "website": "deluxe-uk.com",
+    "notes": "Acquired by Niche & Bespoke Aviation Catering in late 2025.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "london-niche",
+    "name": "Niche & Bespoke Aviation Catering",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "UK private-jet caterer; acquired Deluxe.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "london-bon-soiree",
+    "name": "Bon Soirée",
+    "city": "Luton",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "bonsoiree.co.uk",
+    "notes": "Recommended for Luton.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "london-aria",
+    "name": "Aria Catering",
+    "city": "London — Farnborough / Luton",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGLF",
+      "EGGW"
+    ],
+    "phone": "+44 1276 932 469",
+    "whatsapp": "",
+    "email": "orders@ariacatering.co.uk",
+    "website": "ariacatering.co.uk",
+    "notes": "Farnborough-based; delivers to FAB and Luton.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "london-menu-guru",
+    "name": "Menu Guru",
+    "city": "London — Stansted / Northolt",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Contact Martin (STN). Used out of EGWU and Stansted.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "london-skandl",
+    "name": "SKANDL",
+    "city": "Luton",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Mentioned for EGGW Luton.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "london-provisions",
+    "name": "Harrods / Cédric Grolet / Whole Foods",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGGW",
+      "EGLF",
+      "EGKB",
+      "EGSS",
+      "EGWU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "London bakeries, shops and restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "lugano",
+    "name": "Lugano — station note",
+    "city": "Lugano",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSZA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "luxembourg-luxair",
+    "name": "Luxair Catering",
+    "city": "Luxembourg",
+    "country": "Luxembourg",
+    "region": "Europe",
+    "icao_codes": [
+      "ELLX"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "catering.coordinator@luxairgroup.lu",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-air-cheffs",
+    "name": "Air Cheffs",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "pedidos@aircheffs.com",
+    "website": "aircheffs.com/catering",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-newrest",
+    "name": "Newrest",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Perfect.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-jetex",
+    "name": "Jetex Executive Aviation Madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "+34 91 66 00 625 / +34 696 389 536",
+    "whatsapp": "",
+    "email": "mad-madrid@jetex.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-escriva",
+    "name": "Escrivà Catering",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@escrivacatering.com",
+    "website": "",
+    "notes": "Mixed reviews; reconfirm delivery timing repeatedly.",
+    "operational_note": "",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-mallorca",
+    "name": "Pastelería Mallorca",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "pasteleria-mallorca.com/salados",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-divore",
+    "name": "Divore",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Authentic sandwiches for quick catering.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-restaurants",
+    "name": "VelascoAbella / NOI / SISAPO / Amaterasu / Playing Solo",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Madrid restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "madrid-cold-chain",
+    "name": "Madrid cold-chain warning",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Cold-chain vigilance required.",
+    "operational_note": "Check cold-food temperatures upon return during peak events (F1 busy period saw food return at 22°C with freezer blocks).",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "mallorca-aire",
+    "name": "AIRE Catering",
+    "city": "Mallorca",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEPA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "airecatering.com/es",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "mallorca-catering",
+    "name": "Mallorca Catering",
+    "city": "Mallorca",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEPA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "mallorca-catering.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "mallorca-flanigan",
+    "name": "Flanigan Mallorca",
+    "city": "Mallorca",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEPA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "malaga-jetering",
+    "name": "Jetering Experience",
+    "city": "Málaga & Jerez",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMG",
+      "LEJR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "catering@jeteringexperience.com",
+    "website": "",
+    "notes": "Great quality and helpful service.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "malaga-sky-high",
+    "name": "Sky High Gourmet",
+    "city": "Málaga",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "skyhigh-gourmet.com",
+    "notes": "Used out of Málaga; menu at skyhigh-gourmet.com/menu.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "malaga-el-corte",
+    "name": "El Corte Inglés",
+    "city": "Málaga / Marbella",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEMG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Gourmet provisions.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "jerez-lacarbona",
+    "name": "La Carbona / Bar Juanito",
+    "city": "Jerez / Cádiz",
+    "country": "Spain",
+    "region": "Europe",
+    "icao_codes": [
+      "LEJR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "lacarbona.com",
+    "notes": "Bar Juanito: bar-juanito.com.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "milan-45000",
+    "name": "45,000ft Dining",
+    "city": "Milan — Linate / Malpensa / Bergamo",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIML",
+      "LIMC",
+      "LIME"
+    ],
+    "phone": "+39 3403826301 / +39 347 2723985",
+    "whatsapp": "",
+    "email": "info@45000ftdining.com / orders@45000ftdining.com",
+    "website": "45000ftdining.com",
+    "notes": "Beatrice Bonini (CEO & Co-founder). Operates 24/7 across LIN, MXP and BGY; FA who makes food from scratch and delivers; “the best ever”.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "milan-scaletta",
+    "name": "La Scaletta",
+    "city": "Milan",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIML",
+      "LIMC",
+      "LIME"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "lascalettajetcatering.com",
+    "notes": "Best choice ever.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "milan-hi-fly",
+    "name": "Hi Fly Catering",
+    "city": "Milan",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIML",
+      "LIMC",
+      "LIME"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "hiflycatering.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "munich-mgx",
+    "name": "MGX SkyDyn",
+    "city": "Munich / Stuttgart",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDM",
+      "EDDS"
+    ],
+    "phone": "+49 176 64962593",
+    "whatsapp": "",
+    "email": "order@mgxskydyn.de",
+    "website": "mgxskydyn.de",
+    "notes": "Accommodating custom/gluten-free orders; serves Munich/Southern Germany and neighbouring Austria. @mgxskydyn.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "munich-carlos",
+    "name": "Carlos Aviation Catering",
+    "city": "Munich / Stuttgart",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDM",
+      "EDDS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "inflight-catering.com",
+    "notes": "Operates in Munich and Stuttgart.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "munich-hilton",
+    "name": "Hilton Airport Hotel (Munich)",
+    "city": "Munich",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "stuttgart-options",
+    "name": "Viola / On Air / High Flying",
+    "city": "Stuttgart",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Suggested for EDDS Stuttgart.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "rome-villa-angeli",
+    "name": "Villa degli Angeli",
+    "city": "Rome — Ciampino / FCO",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIRA",
+      "LIRF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@villadegliangelicatering.it",
+    "website": "villadegliangelicatering.it",
+    "notes": "Recommended for Rome and nearby. Restaurant: villadegliangeli.it/ristorante.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "rome-sky-catering",
+    "name": "Sky Catering",
+    "city": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIRA",
+      "LIRF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@skycatering.it",
+    "website": "",
+    "notes": "Recommended for Rome.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "pisa-scaletta",
+    "name": "La Scaletta",
+    "city": "Pisa / Naples / Salerno",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIRP",
+      "LIRN",
+      "LIRI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "lascalettajetcatering.com",
+    "notes": "Recommended for Pisa and other Italian airports.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "salerno-quattro-passi",
+    "name": "Ristorante Quattro Passi",
+    "city": "Salerno",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIRI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "ristorantequattropassi.it",
+    "notes": "Michelin-starred restaurant delivering to Salerno airport.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "rome-hotels",
+    "name": "Hotel Hassler / Fendi / St. Regis",
+    "city": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIRA",
+      "LIRF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Rome hotel and restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "rome-newrest",
+    "name": "Newrest Rome",
+    "city": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIRA",
+      "LIRF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Avoid if possible; watch for strict rules/fees on bringing outside food through Italian airports.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "nice-mango-charlie",
+    "name": "Mango Charlie",
+    "city": "Nice & Côte d’Azur",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFMN"
+    ],
+    "phone": "+33 7 64 05 62 74",
+    "whatsapp": "",
+    "email": "",
+    "website": "mangocharlie.com",
+    "notes": "Overwhelmingly praised as a top caterer in Nice.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "nice-tailored-gourmet",
+    "name": "Tailored Gourmet",
+    "city": "Nice & Côte d’Azur",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFMN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "order@tailoredgourmet.fr",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nice-culinary-jet",
+    "name": "Culinary Jet Catering / Culinary Jet Concierge",
+    "city": "Nice & Côte d’Azur",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFMN"
+    ],
+    "phone": "+33 4 92 13 68 62",
+    "whatsapp": "",
+    "email": "order@culinaryjetconcierge.com",
+    "website": "culinaryjet.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nice-artemis",
+    "name": "Artemis Aviation Requests & Sourcing",
+    "city": "Nice & Côte d’Azur",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFMN"
+    ],
+    "phone": "+33 6 59 24 68 54",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Local sourcing, provisioning, pickups and coordination in Nice/LFMN.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nice-rebecca",
+    "name": "Rebecca Kooking",
+    "city": "Nice & Côte d’Azur",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFMN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "rebeccakooking.com",
+    "notes": "Private chef network.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nice-petite-maison",
+    "name": "La Petite Maison",
+    "city": "Nice",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFMN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant option; closed Sundays.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nuremberg-eagles-kitchen",
+    "name": "Chef Christian Brieske / Eagle’s Kitchen",
+    "city": "Nuremberg",
+    "country": "Germany",
+    "region": "Europe",
+    "icao_codes": [
+      "EDDN",
+      "NUE"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Small quantities, 10/10 quality, plating instructions available.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "oslo-access",
+    "name": "Access Oslo",
+    "city": "Oslo",
+    "country": "Norway",
+    "region": "Europe",
+    "icao_codes": [
+      "ENGM"
+    ],
+    "phone": "+47 912 22 999",
+    "whatsapp": "",
+    "email": "ops@accessoslo.no",
+    "website": "accessoslo.no",
+    "notes": "Contact: Roger Langbakke.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "paris-harry",
+    "name": "Harry Traiteur",
+    "city": "Paris — Le Bourget & City",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFPB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "order@harrytraiteur.fr",
+    "website": "",
+    "notes": "Mixed views; some prefer Kera.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "paris-kera",
+    "name": "Kera Catering",
+    "city": "Paris — Le Bourget & City",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFPB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "app-kera-catering.com",
+    "notes": "Contact Kamal. Praised as far better than Harry Traiteur.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "paris-maison-nordique",
+    "name": "La Maison Nordique",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFPB"
+    ],
+    "phone": "+33 (0)1 41 11 57 57",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "paris-air-culinaire",
+    "name": "Air Culinaire Worldwide France",
+    "city": "Paris — Le Bourget",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFPB"
+    ],
+    "phone": "+33 174371040",
+    "whatsapp": "",
+    "email": "paris@airculinaire.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "paris-uppersky",
+    "name": "Uppersky Gourmet",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFPB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "uppersky-gourmet.com",
+    "notes": "Closed / bankrupt (noted in 2026).",
+    "operational_note": "",
+    "status": "closed",
+    "is_station_note": false
+  },
+  {
+    "id": "paris-provisioning",
+    "name": "Ritz Patisserie / La Grande Épicerie / Le Bon Marché / Galeries Lafayette Gourmet / Caviar House / Petrossian",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFPB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Paris gourmet and provisioning options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "pau-harry-kera",
+    "name": "Harry Catering and Kera",
+    "city": "Pau",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFBP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "See also Southwest France / Northern Spain CFA contact.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "perpignan-novotel",
+    "name": "Novotel Suites Perpignan Centre",
+    "city": "Perpignan",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFMP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Cold appetizers, open sandwiches, fruit.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "prague-neptun",
+    "name": "Neptun Catering",
+    "city": "Prague",
+    "country": "Czech Republic",
+    "region": "Europe",
+    "icao_codes": [
+      "LKPR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "neptuncatering.com",
+    "notes": "Best one for Prague.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "prague-private-jet",
+    "name": "Private Jet Catering",
+    "city": "Prague",
+    "country": "Czech Republic",
+    "region": "Europe",
+    "icao_codes": [
+      "LKPR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Cheaper alternative.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "salzburg-stefan",
+    "name": "Private Fine Dining Catering by Stefan Strasek",
+    "city": "Salzburg",
+    "country": "Austria",
+    "region": "Europe",
+    "icao_codes": [
+      "LOWS",
+      "SZG"
+    ],
+    "phone": "+43 676 4106112",
+    "whatsapp": "",
+    "email": "strasek.privatedining@outlook.com",
+    "website": "",
+    "notes": "Bräuhausstrasse 18, 5020 Salzburg. Recommended for Salzburg.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "salzburg-carlos",
+    "name": "Carlos Aviation Catering",
+    "city": "Salzburg",
+    "country": "Austria",
+    "region": "Europe",
+    "icao_codes": [
+      "LOWS",
+      "SZG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "inflight-catering.com",
+    "notes": "Based in Munich; delivers to SZG.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "salzburg-stanglwirt",
+    "name": "Stanglwirt / Taj Mahal",
+    "city": "Salzburg",
+    "country": "Austria",
+    "region": "Europe",
+    "icao_codes": [
+      "LOWS",
+      "SZG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Stanglwirt hotel/restaurant delivers via taxi; Indian Restaurant Taj Mahal is another option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "st-moritz-options",
+    "name": "Sky Concierge / Badrutt’s Palace / Suvretta House",
+    "city": "St. Moritz / Samedan",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSZS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "skyconcierge.ch",
+    "notes": "Recommended for St. Moritz / Samedan.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "sandefjord",
+    "name": "Sandefjord — station note",
+    "city": "Sandefjord",
+    "country": "Norway",
+    "region": "Europe",
+    "icao_codes": [
+      "ENTO",
+      "TRF"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Direct provider requested after poor experience via ground handler.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "shannon-efg",
+    "name": "EFG Inflight",
+    "city": "Shannon",
+    "country": "Ireland",
+    "region": "Europe",
+    "icao_codes": [
+      "EINN"
+    ],
+    "phone": "+353 (0) 879 079 051 / +353 (0) 614 756 26",
+    "whatsapp": "",
+    "email": "dutymanager@efg.ie",
+    "website": "efg.ie",
+    "notes": "Recommended for Shannon.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "sion-airport",
+    "name": "Restaurant de l’Aéroport / Terminal 60",
+    "city": "Sion",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSGS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Airport restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "sion-kozelsky",
+    "name": "Kozelsky",
+    "city": "Sion",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSGS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "welcome@kozelsky.ch",
+    "website": "",
+    "notes": "Stopped plane deliveries; only offers pickup for events.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "sion-absolute",
+    "name": "Absolute Taste (Geneva)",
+    "city": "Sion",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSGS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Delivers to Sion with high delivery fee.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "stockholm",
+    "name": "Stockholm — station note",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "region": "Europe",
+    "icao_codes": [
+      "ESSB",
+      "ESSA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "zurich-airborne",
+    "name": "Airborne Catering",
+    "city": "Zurich / St. Gallen / Friedrichshafen",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSZH",
+      "LSZR",
+      "EDNY"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@airborne-catering.ch",
+    "website": "airborne-catering.ch",
+    "notes": "St. Gallen and Zurich.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "zurich-cloud50",
+    "name": "Vaisgroup Cloud50",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSZH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "vaisgroup.ch/cloud50",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "zurich-four-points",
+    "name": "Four Points Sheraton",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSZH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Good restaurant and nearby supermarket within walking distance.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "zurich-heinzler",
+    "name": "Heinzler am See",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSZH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Affordable, high quality; seasonal winter closure in January.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "zurich-rotes-haus",
+    "name": "Restaurant Rotes Haus",
+    "city": "Dornbirn / Altenrhein",
+    "country": "Austria",
+    "region": "Europe",
+    "icao_codes": [
+      "LOIH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "roteshaus-restaurant-am-marktplatz.at",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "zurich-bijoux",
+    "name": "Bijoux Catering",
+    "city": "Zurich / Altenrhein",
+    "country": "Switzerland",
+    "region": "Europe",
+    "icao_codes": [
+      "LSZH",
+      "LSZR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Delivers to Altenrhein/Zurich; high prices and mixed value noted.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "tbilisi-handler",
+    "name": "Local handler",
+    "city": "Tbilisi",
+    "country": "Georgia",
+    "region": "Europe",
+    "icao_codes": [
+      "UGTB",
+      "TBS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Can assist with arrangements.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "teesside-duckhouse",
+    "name": "Duckhouse Pantry Private Aviation",
+    "city": "Teesside",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "icao_codes": [
+      "EGNV",
+      "MME"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "jack@theduckhousepantry.co.uk",
+    "website": "",
+    "notes": "Contact Jack. It is good.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "tirana-marriott",
+    "name": "Marriott Hotel",
+    "city": "Tirana",
+    "country": "Albania",
+    "region": "Europe",
+    "icao_codes": [
+      "LATI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Recommended over outside catering due to food-safety concerns.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "tivat",
+    "name": "Tivat — station note",
+    "city": "Tivat",
+    "country": "Montenegro",
+    "region": "Europe",
+    "icao_codes": [
+      "LYTV"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "tours-options",
+    "name": "O Tours de la Table / Toute Bon / Chevalier Traiteur",
+    "city": "Tours",
+    "country": "France",
+    "region": "Europe",
+    "icao_codes": [
+      "LFOT"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "otoursdelatable.fr",
+    "notes": "Toute Bon: toutebon.fr; Chevalier Traiteur: chevaliertraiteur.fr.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "venice-cocos",
+    "name": "Cocos",
+    "city": "Venice",
+    "country": "Italy",
+    "region": "Europe",
+    "icao_codes": [
+      "LIPZ"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Local option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "vienna-amadeus",
+    "name": "Amadeus Catering",
+    "city": "Vienna",
+    "country": "Austria",
+    "region": "Europe",
+    "icao_codes": [
+      "LOWW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "The best / quite nice.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "vienna-plachutta",
+    "name": "Plachutta Take Away Wollzeile",
+    "city": "Vienna",
+    "country": "Austria",
+    "region": "Europe",
+    "icao_codes": [
+      "LOWW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "plachutta.at/take-away-wollzeile",
+    "notes": "Famous for Tafelspitz and schnitzel; praised recently.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "vienna-lowes",
+    "name": "Lowes",
+    "city": "Vienna",
+    "country": "Austria",
+    "region": "Europe",
+    "icao_codes": [
+      "LOWW"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Used urgently; “aren’t great to be honest”.",
+    "operational_note": "",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "zadar-airport",
+    "name": "Zadar Airport Catering",
+    "city": "Zadar",
+    "country": "Croatia",
+    "region": "Europe",
+    "icao_codes": [
+      "LDZD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Catering@zadar-airport.hr",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "zadar-hotels",
+    "name": "Falkensteiner Hotel & SPA / Labrax",
+    "city": "Zadar",
+    "country": "Croatia",
+    "region": "Europe",
+    "icao_codes": [
+      "LDZD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Takeaway hotel option; Labrax seafood.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "abidjan-servair",
+    "name": "Servair",
+    "city": "Abidjan",
+    "country": "Côte d’Ivoire",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "DIAP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Airport caterer.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "abu-dhabi-options",
+    "name": "Executive Gourmet / Gate Gourmet / Jetering Experience",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMAD",
+      "AUH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Gate Gourmet also does restaurant pickups.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "addis-options",
+    "name": "Sheraton Hotel / Addis Catering",
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "HAAB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "aic.dispatch@addiscatering.com.et",
+    "website": "",
+    "notes": "Hotel and airport caterer options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "al-ain-emirates",
+    "name": "Emirates",
+    "city": "Al Ain",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMAL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Delivery possible with extra payment.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bahrain-wael",
+    "name": "Wael Abbas",
+    "city": "Bahrain",
+    "country": "Bahrain",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OBBI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Waelabbas.consultative@gmail.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "baku-novikov",
+    "name": "Novikov Cafe Baku",
+    "city": "Baku",
+    "country": "Azerbaijan",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "UBBB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Mehdicabbarov@gmail.com",
+    "website": "",
+    "notes": "Recommended. JW Marriott: bring your own packaging if possible. Four Seasons and Chayki Restaurant are also mentioned.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "brazzaville-super-u",
+    "name": "Super U (next to Radisson Blu)",
+    "city": "Brazzaville",
+    "country": "Congo",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FCBB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Fresh fruit and provisions.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "cairo-four-seasons",
+    "name": "Four Seasons at Nile Plaza",
+    "city": "Cairo",
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEDF",
+      "CAI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "roomservice.cai@fourseasons.com",
+    "website": "",
+    "notes": "Very good quality; collection may be required.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "cairo-wael-abbas",
+    "name": "Wael Abbas",
+    "city": "Cairo",
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEDF",
+      "CAI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "info@waelabbas.com / Waelabbas.consultative@gmail.com",
+    "website": "",
+    "notes": "Very helpful and responsive; pre-flight photos noted.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "cairo-tiger",
+    "name": "Tiger Aviation",
+    "city": "Cairo",
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEDF",
+      "CAI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "cairo@tigeraviation.aero",
+    "website": "",
+    "notes": "Fast response to adjustments.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "cairo-hotel-asian",
+    "name": "Ramses Hilton / Conrad",
+    "city": "Cairo",
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEDF",
+      "CAI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Good Asian food.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "cairo-zas-air",
+    "name": "Zas Air",
+    "city": "Cairo",
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEDF",
+      "CAI"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Seafood option; small portions noted.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "cape-town-guidance",
+    "name": "Cape Town guidance",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FACT"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Use hotels, restaurants, cafes or Woolworths rather than a caterer.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "cape-town-par-avion",
+    "name": "Par Avion Catering",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FACT"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Strongly warned against.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "casablanca-four-seasons",
+    "name": "Four Seasons",
+    "city": "Casablanca / Rabat",
+    "country": "Morocco",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "GMMN",
+      "GMME"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "yahya.fakrane@fourseasons.com",
+    "website": "",
+    "notes": "Contact Yahya Fakrane; Rabat: +212 703-102322.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "casablanca-ksk",
+    "name": "KSK Luxury Signature / Concierge",
+    "city": "Casablanca / Rabat",
+    "country": "Morocco",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "GMMN",
+      "GMME"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "ksk-luxury-signature.com/en/ksk-concierge",
+    "notes": "Run by a CFA.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dakar-options",
+    "name": "La Fourchette / Le Barolo / Le Cabanon / Le Lagon / Beluga / Boma / Radisson",
+    "city": "Dakar",
+    "country": "Senegal",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "GOOY"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant and hotel options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "doha-qacc",
+    "name": "QACC (Qatar Aircraft Catering Company)",
+    "city": "Doha",
+    "country": "Qatar",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OTHH",
+      "DIA",
+      "DOH"
+    ],
+    "phone": "+974 4010 6493 / +974 4010 6494",
+    "whatsapp": "",
+    "email": "doffcatering@qatarairways.com.qa",
+    "website": "",
+    "notes": "Official caterer; can pick up restaurant/grocery items (confirm markups/prices first).",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "doha-qinwan",
+    "name": "Qinwan Cafe",
+    "city": "Doha",
+    "country": "Qatar",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OTHH",
+      "DIA",
+      "DOH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "qinwandates.com/pages/qinwan-cafe",
+    "notes": "Desserts, dates and date boxes.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "doha-hotels",
+    "name": "Mandarin Oriental / Nobu / Carrefour",
+    "city": "Doha",
+    "country": "Qatar",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OTHH",
+      "DIA",
+      "DOH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Mandarin Oriental and Nobu in the towers; Carrefour online delivery for water/soft drinks/dry stores.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dubai-emirates",
+    "name": "Emirates Catering",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMDW",
+      "DXB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "viporders@ekfc.ae",
+    "website": "",
+    "notes": "Official/primary airport caterer; can pick up from restaurants.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "dubai-jw-marquis",
+    "name": "JW Marriott Marquis",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMDW",
+      "DXB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "DL-JW.DubaiMarquisUAEFlightCatering@marriott.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dubai-jw-marina",
+    "name": "JW Marriott Marina",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMDW",
+      "DXB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dubai-cipriani",
+    "name": "Cipriani / Al Beiruti",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMDW",
+      "DXB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Good spread and packaging.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dubai-al-tamaar",
+    "name": "Al Tamaar",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMDW",
+      "DXB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Newer Dubai caterer.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "dubai-fbo-note",
+    "name": "Dubai FBO note",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OMDW",
+      "DXB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Confirm waiver/rules with handler.",
+    "operational_note": "FBOs often require a food waiver form or restrict outside food unless cleared/crew food.",
+    "status": "warning",
+    "is_station_note": false
+  },
+  {
+    "id": "durban-oyster-box",
+    "name": "The Oyster Box Hotel",
+    "city": "Durban / Umhlanga",
+    "country": "South Africa",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FALE",
+      "DUR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "oysterboxhotel.com",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "durban-umhlanga",
+    "name": "Umhlanga restaurants & cafes",
+    "city": "Durban / Umhlanga",
+    "country": "South Africa",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FALE",
+      "DUR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Butcher Boys, The Host (Indian), Mary & Joe’s Cafe, Marco’s Italian Restaurant.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "durban-newrest",
+    "name": "Newrest Durban",
+    "city": "Durban",
+    "country": "South Africa",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FALE",
+      "DUR"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Avoid.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "gaborone-chef-freedom",
+    "name": "Chef Freedom (Protea Marriott / Radisson Blu)",
+    "city": "Gaborone / Maun",
+    "country": "Botswana",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FBSK",
+      "FBMN"
+    ],
+    "phone": "+267 78743269",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Really good. Maun options: Cresta Maun Hotel and Woolworths.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "hurghada-zas-air",
+    "name": "Zas Air",
+    "city": "Hurghada / Aswan",
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "HEGN",
+      "HESN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Ops@zasair.com",
+    "website": "",
+    "notes": "Hurghada menu contact; mixed/cautious feedback. Sheraton Hurghada and Mövenpick Aswan are hotel options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "jeddah-riyadh-dispatch",
+    "name": "Dispatch Royal VIP / Saudia Catering",
+    "city": "Jeddah / Riyadh / The Red Sea",
+    "country": "Saudi Arabia",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEJN",
+      "OERK",
+      "OERS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "dispatchrvip2@saudiacatering.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "jeddah-inflight-chef",
+    "name": "Inflight Chef",
+    "city": "Jeddah / Riyadh / The Red Sea",
+    "country": "Saudi Arabia",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEJN",
+      "OERK",
+      "OERS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "ops@inflight-chef.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "jeddah-ritz",
+    "name": "The Ritz-Carlton Jeddah",
+    "city": "Jeddah",
+    "country": "Saudi Arabia",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEJN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Harpreet.Bajwa@ritzcarlton.com",
+    "website": "",
+    "notes": "Contact Harpreet Bajwa. 24/7 sourcing across cuisines.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "jeddah-assila",
+    "name": "Assila Hotel",
+    "city": "Jeddah",
+    "country": "Saudi Arabia",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEJN"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "jeddah-catrion",
+    "name": "Catrion",
+    "city": "Jeddah / Riyadh",
+    "country": "Saudi Arabia",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OEJN",
+      "OERK"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Avoid if possible.",
+    "operational_note": "",
+    "status": "blacklist",
+    "is_station_note": false
+  },
+  {
+    "id": "red-sea-edition",
+    "name": "The Edition (The Red Sea)",
+    "city": "The Red Sea",
+    "country": "Saudi Arabia",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OERS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Resort option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "jordan",
+    "name": "Jordan — station note",
+    "city": "Jordan",
+    "country": "Jordan",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "OJAI",
+      "OJAM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "kenya-hotels",
+    "name": "JW Marriott Nairobi / Sankara Autograph Collection",
+    "city": "Nairobi / HKMO",
+    "country": "Kenya",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "HKJK",
+      "HKMO"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "lagos-z-kitchen",
+    "name": "Z Kitchen (also owns Ziya pastries)",
+    "city": "Lagos / Abuja",
+    "country": "Nigeria",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "DNMM",
+      "DNAA"
+    ],
+    "phone": "+234 906 422 2222",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "19 Saka Tinubu St, Victoria Island, Lagos. 100% recommend; custom packing and growing private-jet focus.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "lagos-marriott-bungalows",
+    "name": "Marriott Ikeja / Bungalows Restaurant",
+    "city": "Lagos",
+    "country": "Nigeria",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "DNMM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Good packaging (hot or blast-chilled) and timely delivery.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "abuja-eric-kayser",
+    "name": "Éric Kayser",
+    "city": "Abuja / Lagos",
+    "country": "Nigeria",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "DNAA",
+      "DNMM"
+    ],
+    "phone": "Donald +234 803 350 4264 / Eli +234 704 596 8419 / Branch +234 915 444 432",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Pastries and bite-sized menu items.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "nigeria-logistics",
+    "name": "Nigeria logistics note",
+    "city": "Lagos / Abuja",
+    "country": "Nigeria",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "DNMM",
+      "DNAA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Stick with established hotels/trusted vendors due to local logistics.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "luanda-helt",
+    "name": "Helt Catering",
+    "city": "Luanda",
+    "country": "Angola",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FNLU"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Listed option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "seychelles-kempinski",
+    "name": "Kempinski Seychelles Resort",
+    "city": "Victoria, Mahé",
+    "country": "Seychelles",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FSIA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "kempinski.com/en/seychelles-resort",
+    "notes": "",
+    "operational_note": "Order from a hotel on the same island to avoid high inter-island delivery costs. Air Seychelles flagged for ghosting.",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "seychelles-maia",
+    "name": "Anantara MAIA (Chef Manoj & Ravit)",
+    "city": "Victoria, Mahé",
+    "country": "Seychelles",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "FSIA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Resort option; use same-island supplier to avoid inter-island costs.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "sharm-four-seasons",
+    "name": "Four Seasons Hotel",
+    "city": "Sharm el-Sheikh",
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "HESH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "tangier",
+    "name": "Tangier — station note",
+    "city": "Tangier",
+    "country": "Morocco",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "GMTT",
+      "TNG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "tel-aviv-delis",
+    "name": "Deli’s Catering",
+    "city": "Tel Aviv",
+    "country": "Israel",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "LLBG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "delis.co.il",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "tel-aviv-catering",
+    "name": "Tel Aviv Catering",
+    "city": "Tel Aviv",
+    "country": "Israel",
+    "region": "Middle East & Africa",
+    "icao_codes": [
+      "LLBG"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "telavivcatering@gmail.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "almaty-ritz",
+    "name": "The Ritz-Carlton Almaty",
+    "city": "Almaty",
+    "country": "Kazakhstan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "UAAA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Hotel option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "almaty-sadu",
+    "name": "Sadu Restaurant",
+    "city": "Almaty",
+    "country": "Kazakhstan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "UAAA"
+    ],
+    "phone": "+7 747 259 8177",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "24/7, great food and packaging.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "almaty-benedict",
+    "name": "Benedict / Arnica / Khoroshiy God",
+    "city": "Almaty",
+    "country": "Kazakhstan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "UAAA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Restaurant options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bali-hotels",
+    "name": "5-Star / International Chain Hotels",
+    "city": "Bali",
+    "country": "Indonesia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "WADD"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Bring your own containers/packaging boxes.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bangalore-leela",
+    "name": "The Leela (Bangalore)",
+    "city": "Bangalore",
+    "country": "India",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "VOBL"
+    ],
+    "phone": "+91 6366462537",
+    "whatsapp": "",
+    "email": "pdparcel.tlpb@theleela.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "Check handler rules on outside food/packaging (carton box or basket; plastic/paper bags may not be allowed).",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "delhi-itc-maurya",
+    "name": "ITC Maurya",
+    "city": "New Delhi",
+    "country": "India",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "VIDP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "",
+    "operational_note": "Check handler rules on outside food/packaging (carton box or basket; plastic/paper bags may not be allowed).",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "bangkok-st-regis",
+    "name": "The St. Regis Bangkok",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "VTBS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "FB.Bangkok@stregis.com / Viu.Bangkok@stregis.com",
+    "website": "",
+    "notes": "Recommended over airport catering.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "china-hotels",
+    "name": "JW Marriott / Ritz-Carlton / Four Seasons / Sheraton",
+    "city": "Beijing / Guangzhou / Qionghai / Xiamen / Xi’an / Zhengzhou / Zhangjiajie",
+    "country": "China",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "ZBAA",
+      "ZGGG",
+      "ZLXY",
+      "ZHCC",
+      "ZGDY"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Use hotel catering via handler/trip support (e.g. Asia Trip Support) rather than airport caterers. Four Seasons and Sheraton Guangzhou preferred over LSG Sky Chefs.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "australia-zeva",
+    "name": "Zeva",
+    "city": "Sydney",
+    "country": "Australia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "YSSY"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "zeventscatering.com.au",
+    "notes": "Private chef; great food and packaging.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "australia-gate-gourmet",
+    "name": "Gate Gourmet VIP Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "YSSY"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "vipsyd@gategroup.com",
+    "website": "",
+    "notes": "",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "australia-options",
+    "name": "Sake / Harris Farm / Inflight Services / Shangri-La / Salamanca",
+    "city": "Sydney / Cairns / Hobart",
+    "country": "Australia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "YSSY",
+      "YBCS",
+      "YMHB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Sake Sydney Japanese and Harris Farm Bondi Junction; Inflight Services and Shangri-La Cairns; Hobart Salamanca restaurants or Gate Gourmet VIP Sydney.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "vietnam-sheraton",
+    "name": "Sheraton Hanoi / JW Marriott Hanoi / Sheraton Towers HCMC",
+    "city": "Hanoi / Ho Chi Minh City",
+    "country": "Vietnam",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "VVNB",
+      "VVTS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Sheraton Hanoi praised for WhatsApp coordination, packaging, vegetable pho and private-jet delivery.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "hangzhou",
+    "name": "Hangzhou — station note",
+    "city": "Hangzhou",
+    "country": "China",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "ZSHC"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "hong-kong-options",
+    "name": "CPCS / Hyatt Tsim Sha Tsui / Sheraton Tung Chung",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "VHHH"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Airport and hotel options.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "jakarta",
+    "name": "Jakarta — station note",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "WIHH",
+      "WIII"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "kuala-lumpur-st-regis",
+    "name": "The St. Regis Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "WMKK"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Private Dining.Kuala Lumpur@stregis.com",
+    "website": "",
+    "notes": "Contact Chef Awie. Strongly recommended. JW Marriott is another option.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "maldives-four-seasons",
+    "name": "Four Seasons / Anantara / Sheraton Full Moon Resort",
+    "city": "Maldives — Male / Resorts",
+    "country": "Maldives",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "VRMM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Four Seasons widely praised; Anantara good packaging and instructions; Sheraton hearty portions, good packaging and oven-safe containers.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "singapore-options",
+    "name": "Chef de Maison / Marriott Tang Plaza / Raffles / Ritz-Carlton / Grab / SATS",
+    "city": "Singapore",
+    "country": "Singapore",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "WSSS",
+      "WSSL"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Chef de Maison is ex-CFA. Marriott Tang Plaza, Raffles, Marriott market underneath, Ritz-Carlton takeaway and Grab food delivery. SATS is airline-style and okay if pressed for time.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "tashkent-obi-hayot",
+    "name": "Obi Hayot",
+    "city": "Tashkent",
+    "country": "Uzbekistan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "UTTT",
+      "UZTP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Experienced with private jets; reliable and high quality.",
+    "operational_note": "",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "tashkent-nobile",
+    "name": "Nobile Restaurant (via Tarmac)",
+    "city": "Tashkent",
+    "country": "Uzbekistan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "UTTT",
+      "UZTP"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "Travel@tarmac.uz",
+    "website": "",
+    "notes": "Contact Sherzod at Tarmac. Hyatt Regency takeaway also an option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "tokyo-catering-club",
+    "name": "Tokyo Catering Club / Chef Antreas",
+    "city": "Tokyo / Narita",
+    "country": "Japan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "RJTT",
+      "RJAA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "tokyocateringclub.com",
+    "notes": "Primary Tokyo option.",
+    "operational_note": "Japan strict 72-hour rule, airside delivery/ice fees, small ice bags (specify weight in kg) and item charges if offloading crockery/cutlery.",
+    "status": "recommended",
+    "is_station_note": false
+  },
+  {
+    "id": "tokyo-pjc",
+    "name": "PJC Yokohama",
+    "city": "Tokyo / Yokohama",
+    "country": "Japan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "RJTT",
+      "RJAA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "pjcyokohama@gmail.com",
+    "website": "pjc-yokohama.com",
+    "notes": "Operates across Japan and frequently used via Mainami. Japan 72-hour rule and ice/crockery charges apply.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "tokyo-miki",
+    "name": "Tokyo Catering Miki",
+    "city": "Tokyo",
+    "country": "Japan",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "RJTT",
+      "RJAA"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "linktr.ee/tokyocateringmiki",
+    "notes": "Tokyo option; observe Japan 72-hour rule and delivery fees.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "seoul-brutus",
+    "name": "Brutus Catering",
+    "city": "Seoul",
+    "country": "South Korea",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "RKSS"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "brutuscatering.com",
+    "notes": "Seoul RKSS option.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  },
+  {
+    "id": "ulaanbaatar",
+    "name": "Ulaanbaatar — station note",
+    "city": "Ulaanbaatar",
+    "country": "Mongolia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "ZMUB"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "notes": "Requested; no specific vendor logged yet.",
+    "operational_note": "",
+    "status": "station",
+    "is_station_note": true
+  },
+  {
+    "id": "whitsunday-fish-dvine",
+    "name": "Fish D’Vine",
+    "city": "Whitsunday / Hamilton Island",
+    "country": "Australia",
+    "region": "Asia-Pacific",
+    "icao_codes": [
+      "YBHM"
+    ],
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "fishdvine.com.au/catering-events",
+    "notes": "Mainland caterer; can arrange boat transport to Hamilton Island.",
+    "operational_note": "",
+    "status": "listed",
+    "is_station_note": false
+  }
+]
