@@ -230,7 +230,7 @@ export function SupplierCard({
               aria-controls={emailRowId}
               className={solidButtonClass}
             >
-              Email order
+              Email
             </button>
           ) : null}
 

@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { createClient } from "@supabase/supabase-js";
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
@@ -111,7 +111,7 @@ function norm(value) {
   return clean(value).toLowerCase();
 }
 
-function normalizeName(value) {
+export function normalizeName(value) {
   return norm(value)
     .replace(/[^a-z0-9]+/g, " ")
     .replace(/\b(and|or|the)\b/g, " ")
@@ -452,7 +452,7 @@ function parseEntry(raw) {
 }
 
 
-function parseDirectory(text) {
+export function parseDirectory(text) {
   const suppliers = new Map();
   const stationNotes = new Map();
   let region = "";
@@ -653,7 +653,7 @@ function nameOverlap(left, right) {
   return score;
 }
 
-function findSupplierMatch(entry, existing, existingByName) {
+export function findSupplierMatch(entry, existing, existingByName) {
   const name = normalizeName(entry.name);
   const exactCity = existing.find(
     (row) =>
@@ -722,7 +722,7 @@ function findSupplierMatch(entry, existing, existingByName) {
   return bestRow;
 }
 
-function findStationMatch(entry, existing) {
+export function findStationMatch(entry, existing) {
   const station = existing.find(
     (row) =>
       row.entry_type === "station_note" &&
@@ -774,6 +774,11 @@ function needsUpdate(row, payload) {
   );
 }
 
+const isMain =
+  process.argv[1] !== undefined &&
+  import.meta.url === pathToFileURL(process.argv[1]).href;
+
+if (isMain) {
 const dryRun = process.argv.includes("--dry-run");
 const masterText = readFileSync(MASTER_PATH, "utf8");
 const parsed = parseDirectory(masterText);
@@ -1054,5 +1059,6 @@ if (!canUpdate && updates.length > 0) {
   console.log(
     "Existing rows were not updated because UPDATE is denied. Run supabase/grants.sql, then re-run this script to apply the station-note renames/reclassifications.",
   );
+}
 }
 

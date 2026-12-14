@@ -183,6 +183,7 @@ export function matchesSupplierSearch(
     supplier.name,
     supplier.city,
     supplier.country,
+    supplier.region,
     supplier.email,
     getSupplierNoteText(supplier),
     ...getSupplierReviews(supplier).map((review) => review.comment),
@@ -222,10 +223,20 @@ export function isPlaceholderSupplierTitle(supplier: Supplier): boolean {
 
 export function isValidSupplier(supplier: Supplier): boolean {
   const name = typeof supplier.name === "string" ? supplier.name.trim() : "";
+
+  if (!name) {
+    return false;
+  }
+
+  // A row stays visible when it has actionable contact details OR real crew
+  // note content. Contactless-but-real entries (e.g., the Lisbon hotel/caterer
+  // rows and the Cascais aerodrome station note, which carry crew notes but no
+  // phone/email) must remain searchable — dropping them is what made "lisbon"
+  // return zero results. Truly empty shells (no contact AND no note text) are
+  // still filtered out.
   return (
-    name.length > 0 &&
-    hasSupplierContactInfo(supplier) &&
-    !isPlaceholderSupplierTitle(supplier)
+    hasSupplierContactInfo(supplier) ||
+    getSupplierNoteText(supplier).trim().length > 0
   );
 }
 
@@ -236,31 +247,56 @@ export async function fetchSuppliers(): Promise<Supplier[]> {
     );
   }
 
-  const [supplierResult, reviewResult] = await Promise.all([
-    supabase
+  // Supabase caps a single .select() at 1,000 rows, so fetch every page with
+  // .range() batches to guarantee no suppliers or reviews are ever cut off.
+  const PAGE_SIZE = 1000;
+  const allSuppliers: Supplier[] = [];
+  const allReviews: Review[] = [];
+
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error } = await supabase
       .from("suppliers")
       .select("*")
       .order("is_featured", { ascending: false, nullsFirst: false })
-      .order("name", { ascending: true }),
-    supabase
-      .from("reviews")
-      .select("id,supplier_id,author_name,comment,rating,created_at")
-      .order("created_at", { ascending: false }),
-  ]);
+      .order("name", { ascending: true })
+      .order("id", { ascending: true })
+      .range(from, from + PAGE_SIZE - 1);
 
-  if (supplierResult.error) {
-    throw new Error(supplierResult.error.message);
+    if (error) {
+      throw new Error(error.message);
+    }
+
+    const page = (data ?? []) as Supplier[];
+    allSuppliers.push(...page);
+
+    if (page.length < PAGE_SIZE) {
+      break;
+    }
   }
 
-  if (reviewResult.error) {
-    console.warn(
-      `Could not load community reviews: ${reviewResult.error.message}`,
-    );
+  for (let from = 0; ; from += PAGE_SIZE) {
+    const { data, error } = await supabase
+      .from("reviews")
+      .select("id,supplier_id,author_name,comment,rating,created_at")
+      .order("created_at", { ascending: false })
+      .range(from, from + PAGE_SIZE - 1);
+
+    if (error) {
+      console.warn(`Could not load community reviews: ${error.message}`);
+      break;
+    }
+
+    const page = (data ?? []) as Review[];
+    allReviews.push(...page);
+
+    if (page.length < PAGE_SIZE) {
+      break;
+    }
   }
 
   const reviewsBySupplier = new Map<string, Review[]>();
 
-  for (const review of (reviewResult.data ?? []) as Review[]) {
+  for (const review of allReviews) {
     const key = String(review.supplier_id);
     const current = reviewsBySupplier.get(key) ?? [];
     current.push(review);
@@ -268,7 +304,7 @@ export async function fetchSuppliers(): Promise<Supplier[]> {
   }
 
   return sortSuppliers(
-    ((supplierResult.data ?? []) as Supplier[])
+    allSuppliers
       .map((supplier) => ({
         ...supplier,
         note_content:
